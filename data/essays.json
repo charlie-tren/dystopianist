@@ -4481,5 +4481,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-11-28"
+  },
+  {
+    "date": "2026-11-28",
+    "thinker": "confucius",
+    "name": "Confucius",
+    "dates": "551-479 BC",
+    "object": "Jaws (1975)",
+    "verdict": "two notes, enough",
+    "score": 7.4,
+    "essay": "The Master was taken to see a film in which a shark troubles a seaside town, and afterwards he said, 'For the first half of it I saw almost nothing of the creature, and I was more afraid then than later. The eye is easily satisfied by what it is shown; the mind is not satisfied until it has supplied the rest.' The Master said, 'The makers knew this, or they were made to know it by a machine that would not work. To be forced into restraint and to profit by it is better than to have been restrained by one's own wisdom, but it is not so rare.' The Master said, 'The mayor wishes the beaches open because the town must eat. The officer of the law knows the water is not safe, and yet he is slow to say it loudly. The fisherman knows the sea, and he is proud. I have met all three, and I have been, on some days, each of them.' The Master said, 'The wise see the danger before the bathing; the bold go out to meet it; the careless stay in the water and are surprised.' The Master said, 'The music is two notes, and they are enough. A few things well repeated will bring a man to his feet more surely than many things said once.' The Master said, 'I do not know that the film wishes to teach anything. But it asks the watcher to sit still and be afraid in company, and a man who has done so may be gentler to the one beside him.'",
+    "generated": "2026-11-28T22:49:33+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-11-28"
   }
 ]
