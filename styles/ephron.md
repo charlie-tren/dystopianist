@@ -43,6 +43,8 @@ Source: pastiche written for this repo (still in copyright)
 - "the Tube escalator" is generic; Ephron would pin it to a named station or street, the way she names real places and brands. Seen in a published essay: "It wants you to say hello to a stranger on the Tube escalator" (found 2026-10-22).
 - A generic product description where Ephron would name the brand or model of the bed or mattress, as she does with the Pratesi sheets in the same sentence. Seen in a published essay: "a lumpy mattress" (found 2026-11-10).
 - The gown is left generic; Ephron would pin the complaint to a specific item or maker, not a category of object. Seen in a published essay: "complain about the hospital gown" (found 2026-11-10).
+- The purse is a generic category of object; Ephron would name the actual bag or maker, as she names real brands elsewhere. Seen in a published essay: "a woman holding a purse she has been told is not hers" (found 2026-11-29).
+- The elevator is unpinned; Ephron would tie it to a specific detail of the building or the room, such as a named lift, floor, or brass grille. Seen in a published essay: "The woman from legal took the elevator, alone" (found 2026-11-29).
 ## Log
 
 - 25/08/2026 - added. Both samples are mine: she died in 2012 and is in copyright until 2083, so there is no free source. Expect a looser likeness than the writers with real prose.
