@@ -45,6 +45,8 @@ Source: pastiche written for this repo (still in copyright)
 - The gown is left generic; Ephron would pin the complaint to a specific item or maker, not a category of object. Seen in a published essay: "complain about the hospital gown" (found 2026-11-10).
 - The purse is a generic category of object; Ephron would name the actual bag or maker, as she names real brands elsewhere. Seen in a published essay: "a woman holding a purse she has been told is not hers" (found 2026-11-29).
 - The elevator is unpinned; Ephron would tie it to a specific detail of the building or the room, such as a named lift, floor, or brass grille. Seen in a published essay: "The woman from legal took the elevator, alone" (found 2026-11-29).
+- The confession is pushed onto "you" and "everyone" and stays a general observation. Ephron would have admitted it directly ("I leave the wet towels in there until Thursday"), since she is never above the thing she describes. Seen in a published essay: "Then you leave the wet towels in there until Thursday. Everyone does this. Everyone also pretends they do not." (found 2026-11-29).
+- The close is a neat, pleasant joke that wraps the piece up. The voice calls for a sudden turn to something unfunny and true that the rest of the piece was circling, not a tidy final reversal. Seen in a published essay: "My mother would have said I was not paying attention. She would have been right about that, too." (found 2026-11-29).
 ## Log
 
 - 25/08/2026 - added. Both samples are mine: she died in 2012 and is in copyright until 2083, so there is no free source. Expect a looser likeness than the writers with real prose.

@@ -4523,5 +4523,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-11-29"
+  },
+  {
+    "date": "2026-11-29",
+    "thinker": "ephron",
+    "name": "Nora Ephron",
+    "dates": "1941-2012",
+    "object": "the washing machine",
+    "verdict": "competent and guilty",
+    "score": 5.6,
+    "essay": "My mother never trusted a washing machine she hadn't personally supervised. She had a Maytag in the basement of our house in Beverly Hills, and she would stand over it with her arms folded, like a woman waiting for a teenager to come clean about the car. It was a very good machine. It did not matter. She believed that if you walked away, something would happen, and she was right, although what happened was usually me. I have a Miele now, bought after a long and shameful conversation with a salesman on Third Avenue who called it an investment. It has eleven cycles. I use one. The one is called Normal, and I like it because it is the only thing in my apartment that has ever described me that way. Here is what I know about the washing machine. It is the one appliance that makes you feel competent and guilty in equal parts. You put in a load, you press a button, and an hour later your life is slightly cleaner. Then you leave the wet towels in there until Thursday. Everyone does this. Everyone also pretends they do not. I have gone to dinner parties where people discussed their marriages with more candor than they discuss the damp sock at the bottom of the drum. My mother would have said I was not paying attention. She would have been right about that, too.",
+    "generated": "2026-11-29T23:11:01+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-11-29"
   }
 ]
