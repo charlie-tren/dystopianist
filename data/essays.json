@@ -4509,5 +4509,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-11-29"
+  },
+  {
+    "date": "2026-11-29",
+    "thinker": "franklin",
+    "name": "Benjamin Franklin",
+    "dates": "1706-1790",
+    "object": "emojis",
+    "verdict": "a poor bargain",
+    "score": 1.7,
+    "essay": "A letter that once cost me an hour to compose, and a shilling to send, now arrives from my grandson's acquaintances as a row of small yellow faces; and I confess I have spent more time puzzling over these faces than I ever spent on the letters they replaced. One of them weeps while it laughs. Whether the writer was merry or sorrowful I could not determine, and the answer, when I at last obtain'd it, was that he was both, which a few plain words would have told me in half the time. I do not deny the device has a use. A face at the foot of a sentence may soften a jest that would otherwise give offence; I have known a pointed remark, in plain print, lose a friend, and I would gladly have had such a plaster at hand. The saving is real for the writer, who spares himself the trouble of choosing his words with care. But that is precisely the cost. The labour spar'd by the writer is laid upon the reader, who must guess; and a language that two men may read two ways is a poor bargain, whatever it saves in ink. The Chinese, I am told, pay dearly for their characters with years of study. We seem resolv'd to pay the same price, and to receive in return the vocabulary of an infant. I judge it not worth the exchange.",
+    "generated": "2026-11-29T18:01:12+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-11-29"
   }
 ]
