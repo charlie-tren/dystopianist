@@ -4551,5 +4551,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-11-30"
+  },
+  {
+    "date": "2026-11-30",
+    "thinker": "tolstoy",
+    "name": "Leo Tolstoy",
+    "dates": "1828-1910",
+    "object": "emojis",
+    "verdict": "empty symbols",
+    "score": 1.2,
+    "essay": "When men cease to feel genuine love or sorrow for their neighbours, they inevitably seek substitutes to conceal their indifference. The small coloured pictures which people send to one another today in place of words are precisely such substitutes. A man who feels true grief does not select a painted sign of weeping to send to his brother; he suffers, and if he speaks, he uses plain words born of his suffering. But the idle man, who feels nothing and wishes only to appear to feel, substitutes a manufactured image for the labour of real thought and genuine compassion. This practice does not bring men together; it separates them. It allows them to pretend to express affection, sympathy, and joy without making any effort of the heart. By replacing the difficult, honest expression of human feeling with cheap, ready-made signs, men accustom themselves to falsity. They give their neighbours these empty symbols and believe they have fulfilled their moral duty, while the peasants and working people who toil to produce their food and shelter receive no real love or assistance from them. A society that substitutes printed pictures for the truth of human feeling has surrendered to deception, because a manufactured symbol can never express the soul of a man.",
+    "generated": "2026-11-30T18:01:51+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-11-30"
   }
 ]

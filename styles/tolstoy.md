@@ -70,6 +70,8 @@ Source: What Is Art? (1897, Maude translation), Project Gutenberg #64908
 - 'Elaborate' is a mitigating adjective that concedes craft; Tolstoy would call it a falsity flatly, without admiring the workmanship. Seen in a published essay: "to construct an elaborate falsity" (found 2026-11-22).
 - 'Minor' softens the charge and makes the matter sound mild; Tolstoy would state the suffering literally, as plain mishaps or suffering, without qualifying it. Seen in a published essay: "suffer minor mishaps" (found 2026-11-22).
 - The upholstery is a sardonic, decorative detail that edges toward the wry touch the voice excludes; Tolstoy would name the place plainly, as a theatre, and let the argument carry the contempt. Seen in a published essay: "sit in an upholstered theatre" (found 2026-11-22).
+- The decorative adjectives 'small' and 'coloured' add a faintly sardonic, descriptive touch; Tolstoy would name them plainly as 'these pictures' or 'printed pictures' and let the argument carry the contempt. Seen in a published essay: "The small coloured pictures which people send to one another today" (found 2026-11-30).
+- 'Has surrendered' is a military metaphor, and Tolstoy would state the charge literally, e.g. 'has come to live by deception' or 'lives by lies'. Seen in a published essay: "A society that substitutes printed pictures for the truth of human feeling has surrendered to deception" (found 2026-11-30).
 ## Log
 
 - 28/08/2026 - added at Charlie's request from a list of sixteen. Real prose, two passages from What Is Art? via `tools/gutenberg_shots.py`. Italic markup stripped from the quoted text.
