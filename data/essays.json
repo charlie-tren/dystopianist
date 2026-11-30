@@ -4537,5 +4537,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-11-29"
+  },
+  {
+    "date": "2026-11-30",
+    "thinker": "aurelius",
+    "name": "Marcus Aurelius",
+    "dates": "121-180",
+    "object": "Jaws (1975)",
+    "verdict": "examine the signal",
+    "score": 3.8,
+    "essay": "Thou knowest the shark is a machine. It was made of rubber and steel, and it broke often. Thou knowest this, and still thou art afraid. Mark how the maker met the fault. The beast would not work, so he showed it little. A fin. A yellow barrel. A line running out. Thou art made to fear what thou canst not see. That is the lesson in it. The mind builds a worse thing than any hand could build. Thy own fear is the better craftsman. Observe the town also. The officials want the beaches open. They want the summer. A death is an inconvenience to the trade. Thou hast done the same, hiding a plain fact because it was costly to speak. Observe the three men in the boat. One is learned, one is rough, one is frightened and honest. Each of them is useless to the others until the sea strips off his pretence. They compare scars, and the comparing is vain. The water does not read them. The film wants thy body tense, and it gets it. A low note, then two. Thou knowest the trick and the muscles obey anyway. So take the measure of it. Thy fear answers to a signal, not to a danger. Examine the signal before thou obeyest it.",
+    "generated": "2026-11-30T02:43:02+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-11-30"
   }
 ]
