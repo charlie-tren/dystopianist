@@ -4579,5 +4579,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-01"
+  },
+  {
+    "date": "2026-12-01",
+    "thinker": "montaigne",
+    "name": "Michel de Montaigne",
+    "dates": "1533-1592",
+    "object": "the step counter",
+    "verdict": "corrupts a pleasure",
+    "score": 3.8,
+    "essay": "I walked this morning to the end of my own orchard and back, as I have done these thirty years, and thought nothing of it until a neighbour's son, who carries one of those little tallies about his wrist, informed me that I had not yet walked enough to be counted among the diligent. I confess I was more wounded than the matter deserved; and I have been turning it over since, to learn why. Perhaps because I had supposed, without ever saying so to myself, that a man's walking was his own business, and that the pleasure of it lay precisely in not knowing how far it went: my thoughts wander best when my feet are not being reckoned. Yet I would be dishonest if I pretended I never count. I count my sleepless hours, my years, the dishes I have refused at table, and I find the habit of counting is more natural to me than the virtues it is meant to serve. So I do not know whether this wrist-keeper corrupts a pleasure or only gives a name to a vanity I already had. I have noticed, and I suspect it is true of others too, that a thing measured soon begins to be done for the measure; and the man who walks to satisfy his figure may be walking no more freely than a prisoner paces his cell, though his cell be larger. Still, I have known many who would not have stirred from their chairs at all without such a reproach, and I cannot say that their legs are the worse for being driven by it. I leave the matter there, and shall go out again, I think, tomorrow, and try not to look.",
+    "generated": "2026-12-01T09:55:56+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-01"
   }
 ]
