@@ -83,6 +83,9 @@ Source: Specimen Days (1882), Project Gutenberg #8813
 - A generalising statement about literature's history. A Whitman note would stay with the seen people and objects rather than comment on the trend. Seen in a published essay: "Printed words had gone quiet so long." (found 2026-11-25).
 - A hedging gloss that corrects the place into a modern equivalent. Whitman would name the one place he stood in, with no qualifying aside. Seen in a published essay: "or its modern cousin, the bus shelter" (found 2026-11-25).
 - A tidy evaluative verdict closing the catalogue. Whitman's delight would show in the next seen things, not in an approving judgment on them. Seen in a published essay: "Good. Let them." (found 2026-11-25).
+- A decorative simile that stops the noun-catalogue; Whitman would keep to the seen passengers (the drummer, the grandmother, the soldier) and let the tipping seats stand without a figure. Seen in a published essay: "like a field of wheat in wind" (found 2026-12-01).
+- A metaphorical, abstract-sounding phrase in place of the seen object; Whitman would name the shades or the sun as he saw them, with no ornamental 'of pure gold'. Seen in a published essay: "window shades pulled down on a sun of pure gold" (found 2026-12-01).
+- An abstract label that sums up the scene as a theme; Whitman would show the reclining seats and the passengers taking their inches rather than announce what they mean. Seen in a published essay: "I say it is a democracy too" (found 2026-12-01).
 ## Log
 
 - 26/08/2026 - added. Samples pulled verbatim from Specimen Days (1882), Project Gutenberg #8813 via tools/gutenberg_shots.py.

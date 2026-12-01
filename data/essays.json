@@ -4565,5 +4565,19 @@
     "provider": "gemini",
     "scored_by": "claude/100",
     "reread": "2026-11-30"
+  },
+  {
+    "date": "2026-12-01",
+    "thinker": "whitman",
+    "name": "Walt Whitman",
+    "dates": "1819-1892",
+    "object": "reclining a seat on a plane",
+    "verdict": "a democracy too",
+    "score": 7.6,
+    "essay": "Aloft over Nebraska, I suppose, or Iowa, a little past the dinner trays, and the man in front of me lets himself back. Click, a thump, and his head comes into my lap's neighborhood, a bald spot, a pair of headphones, a paper cup of ginger ale tilting on my tray-table. I say the thing is a nuisance and I say it is a democracy too. Mine goes back an inch also; I press the button, I take my inch, and the woman behind me takes hers. So down the whole length of the cabin, rows of men and women tipping toward the rear, one after another, like a field of wheat in wind: the drummer with his sample case under the seat, the grandmother with her knitting bag, the boy with the sneakers off, the soldier in his duffel-coat, the baby on a shoulder, the stewardess with her cart pushing through, knocking knees, saying pardon, pardon. Blankets, pillows the size of a loaf, window shades pulled down on a sun of pure gold. Snores begin by Cheyenne. I like it. I take the inch. The engines go on, the wing shakes a little, the Rockies are somewhere underneath, and my neck, at last, finds the rest.",
+    "generated": "2026-12-01T07:45:58+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-01"
   }
 ]
