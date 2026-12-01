@@ -4593,5 +4593,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-01"
+  },
+  {
+    "date": "2026-12-01",
+    "thinker": "tolstoy",
+    "name": "Leo Tolstoy",
+    "dates": "1828-1910",
+    "object": "escape rooms",
+    "verdict": "playing at working",
+    "score": 0.9,
+    "essay": "Men and women pay money to be shut in a room for an hour, and the whole of the entertainment is that they must get out of it. They are not prisoners; the door is not locked in any way that matters; they know that someone stands outside with the key and that they will be released at the end of the hour whether they have solved anything or not. Yet they call this pleasure, and they pay for it a sum which a labouring family would live on for several days. What is it for? It is for nothing. A man is set to find a number hidden in a clock, so that he may open a box, so that he may find another number. None of these numbers has any meaning, no person is helped by their discovery, and no bread is grown or cloth made by it. The labour is invented in order that the idle may have the feeling of labour without its purpose, as one gives a child a toy spade because he cannot be trusted with a real one. And who pays? The room is built, cleaned, lit and kept by people who are shut in a real room every day, from necessity, for wages that do not release them. The players cannot see this. They emerge, photograph themselves, and say that they have worked together. They have not worked. They have played at working, and this play is one more way of teaching the rich to be content with idleness.",
+    "generated": "2026-12-01T18:01:33+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-01"
   }
 ]
