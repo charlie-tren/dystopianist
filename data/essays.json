@@ -4635,5 +4635,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-02"
+  },
+  {
+    "date": "2026-12-02",
+    "thinker": "wilde",
+    "name": "Oscar Wilde",
+    "dates": "1854-1900",
+    "object": "the hot shower",
+    "verdict": "a small religion",
+    "score": 9.2,
+    "essay": "Nobody sings in a cold bath. This is the whole case for the hot shower, and the Puritans never answered it. A man who stands beneath a warm rain at seven in the morning will forgive his enemies, his creditors, and occasionally his tailor. It is the one place where one is certain of being brilliant. The wit that deserts us at dinner arrives, punctual and fully dressed, the moment we are not. We compose our best letters there, and our finest retorts, and we are never so persuasive as when addressing the tiles. Unfortunately the soap seldom takes notes. The moralists complain that it is a luxury. I should be sorry if it were anything else. Necessities are what we put up with; luxuries are what we believe in. The shower has made a small religion of the ordinary morning, and its congregation is remarkably devout, though somewhat reluctant to leave. It also has the rare distinction of being honest. Water has no opinion of your reputation. It falls equally upon the poet and the plumber, and each emerges convinced that he is the more improved. One is told that the truly virtuous end with a cold rinse. I admire them enormously. I merely decline to sit beside them at breakfast.",
+    "generated": "2026-12-02T18:21:59+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-02"
   }
 ]
