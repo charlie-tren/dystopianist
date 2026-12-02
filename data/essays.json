@@ -4607,5 +4607,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-01"
+  },
+  {
+    "date": "2026-12-02",
+    "thinker": "whitman",
+    "name": "Walt Whitman",
+    "dates": "1819-1892",
+    "object": "painkillers",
+    "verdict": "i like it",
+    "score": 8.4,
+    "essay": "Aspirin on the kitchen sill, ibuprofen in the coat pocket, the white bottle in the glove box, two tablets in the bottom of a purse with the keys, lint, a comb, a bus transfer. Pharmacy at the corner at eleven at night, lit; clerk behind the counter, shelves of blue and orange boxes, a man in line with his jaw swollen, a woman with a child hot-headed on her shoulder. Water from the tap in a paper cup. I saw the surgeon's wards once, the cots, the sawn limbs, the boys in the night calling for mother; laudanum and brandy, a little morphine when there was any, a nurse's hand on a forehead, and that was all the store. So I take off my hat to the bottle. Headache of the clerk, back of the mason, knees of the old conductor, the teeth, the monthly cramp, the broken wrist in the waiting room, the long night of the fever, each with its small round pill going down. I am not ashamed to say I like it. The stooped man straightens at the counter; the woman lifts her load and goes out; the mason is up the ladder Tuesday morning with his hod, whistling, the hod, the bricks, the mortar, the sun on the wall.",
+    "generated": "2026-12-02T14:27:53+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-02"
   }
 ]

@@ -86,6 +86,10 @@ Source: Specimen Days (1882), Project Gutenberg #8813
 - A decorative simile that stops the noun-catalogue; Whitman would keep to the seen passengers (the drummer, the grandmother, the soldier) and let the tipping seats stand without a figure. Seen in a published essay: "like a field of wheat in wind" (found 2026-12-01).
 - A metaphorical, abstract-sounding phrase in place of the seen object; Whitman would name the shades or the sun as he saw them, with no ornamental 'of pure gold'. Seen in a published essay: "window shades pulled down on a sun of pure gold" (found 2026-12-01).
 - An abstract label that sums up the scene as a theme; Whitman would show the reclining seats and the passengers taking their inches rather than announce what they mean. Seen in a published essay: "I say it is a democracy too" (found 2026-12-01).
+- An abstract, theme-like phrase in the catalogue; Whitman would name the thing seen, such as the bed, the sheet, or the thermometer. Seen in a published essay: "the long night of the fever" (found 2026-12-02).
+- A descriptive clause that stops the noun-catalogue; Whitman would name the pill or the glass and let the sight stand. Seen in a published essay: "each with its small round pill going down" (found 2026-12-02).
+- The adjective 'hot-headed' is an ambiguous figure (it usually means quick-tempered) where Whitman would name the child or the fever plainly. Seen in a published essay: "a woman with a child hot-headed on her shoulder" (found 2026-12-02).
+- A tidy summing-up of the scene as a theme; Whitman would close on the next seen things rather than characterise what the list adds up to. Seen in a published essay: "and that was all the store" (found 2026-12-02).
 ## Log
 
 - 26/08/2026 - added. Samples pulled verbatim from Specimen Days (1882), Project Gutenberg #8813 via tools/gutenberg_shots.py.
