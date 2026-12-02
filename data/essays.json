@@ -4621,5 +4621,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-02"
+  },
+  {
+    "date": "2026-12-02",
+    "thinker": "dickens",
+    "name": "Charles Dickens",
+    "dates": "1812-1870",
+    "object": "self-checkout machines",
+    "verdict": "convenience for whom?",
+    "score": 0.9,
+    "essay": "I was lately informed by a lady of lacquered voice, who dwelt somewhere inside a pillar of grey plastic, that there was an unexpected item in the bagging area. There was nothing of the kind. There was a loaf of bread, a quarter of tea, and a cabbage of no particular character; and I protest that I had never in my life been so accused. I stood and stared at the cabbage. The cabbage, I will swear, stared back at me, with the guilty, glazed composure of a vegetable who has been taken up on suspicion and means to say nothing without his solicitor. Now observe the arrangement. The proprietor of this shop, who has a roof, a ledger, and a very handsome profit, has hired me to do the work of a clerk, and has not paid me. He has not so much as said Good morning. He has posted at my elbow a young person in a lanyard, who is shepherd to eight such pillars at once, and who comes, when summoned by a flashing light, with the weary air of a turnkey answering the bell of a refractory felon. And this is called Convenience! Convenience for whom, I ask; convenience for whom, and at whose cost, and with what gratitude returned? I have been made my own shopman, my own thief, and my own magistrate, in a single forenoon, and been thanked by nobody for any of the three.",
+    "generated": "2026-12-02T16:47:47+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-02"
   }
 ]
