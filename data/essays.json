@@ -4679,5 +4679,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-03"
+  },
+  {
+    "date": "2026-12-03",
+    "thinker": "austen",
+    "name": "Jane Austen",
+    "dates": "1775-1817",
+    "object": "self-checkout machines",
+    "verdict": "a lesser relief",
+    "score": 1.4,
+    "essay": "Mrs. Harcourt, who had been served at the same counter for eleven years and was known there by her Christian name, found herself lately directed to a small station near the door, where she was to perform for herself the offices of the shopkeeper, and to be thanked, at the end, by a voice that had never learnt hers. She submitted with perfect composure. A lady of her connexions does not complain of a want of attention in public; she merely observes that she was a good deal occupied, and that the cheese, which had hitherto been weighed by a young man of known good nature, was now weighed by a principle. The saving, I am assured, is considerable, though it has not yet been my fortune to meet with anyone who has received it. The proprietors are understood to be much gratified, and the customers, who are now permitted to carry their own parcels through every stage of the transaction, are understood to be gratified likewise, since nobody has been heard to say otherwise within reach of the machine. It is certainly a relief to be spared the inquiries of a stranger concerning one's bag; it is a lesser relief to be inquired after, at intervals, by a screen, regarding an unexpected article in the bagging area, which proves on examination to be one's own. A young attendant presides over six of these stations, and is very obliging whenever they are in disgrace.",
+    "generated": "2026-12-03T20:59:45+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-03"
   }
 ]
