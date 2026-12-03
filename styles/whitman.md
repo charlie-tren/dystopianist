@@ -90,6 +90,9 @@ Source: Specimen Days (1882), Project Gutenberg #8813
 - A descriptive clause that stops the noun-catalogue; Whitman would name the pill or the glass and let the sight stand. Seen in a published essay: "each with its small round pill going down" (found 2026-12-02).
 - The adjective 'hot-headed' is an ambiguous figure (it usually means quick-tempered) where Whitman would name the child or the fever plainly. Seen in a published essay: "a woman with a child hot-headed on her shoulder" (found 2026-12-02).
 - A tidy summing-up of the scene as a theme; Whitman would close on the next seen things rather than characterise what the list adds up to. Seen in a published essay: "and that was all the store" (found 2026-12-02).
+- This is a flat evaluative verdict on the scene; Whitman's delight would come through the seen things (the buzzing phone, the thumbs-up, the dots), not through a stated opinion about them. Seen in a published essay: "I like it. I say so plainly." (found 2026-12-03).
+- This is an abstract summing-up of the scene as a theme (inclusion); Whitman would name the people on the porch and their things rather than state what the scene means. Seen in a published essay: "Nobody is left out on the porch." (found 2026-12-03).
+- 'The clan' is an abstract collective standing in for the seen people; Whitman would name the individual cousins, aunts, or voices he actually hears. Seen in a published essay: "the voices of the clan jostling in" (found 2026-12-03).
 ## Log
 
 - 26/08/2026 - added. Samples pulled verbatim from Specimen Days (1882), Project Gutenberg #8813 via tools/gutenberg_shots.py.

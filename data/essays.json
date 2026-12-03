@@ -4600,13 +4600,14 @@
     "name": "Leo Tolstoy",
     "dates": "1828-1910",
     "object": "escape rooms",
-    "verdict": "playing at working",
-    "score": 0.9,
-    "essay": "Men and women pay money to be shut in a room for an hour, and the whole of the entertainment is that they must get out of it. They are not prisoners; the door is not locked in any way that matters; they know that someone stands outside with the key and that they will be released at the end of the hour whether they have solved anything or not. Yet they call this pleasure, and they pay for it a sum which a labouring family would live on for several days. What is it for? It is for nothing. A man is set to find a number hidden in a clock, so that he may open a box, so that he may find another number. None of these numbers has any meaning, no person is helped by their discovery, and no bread is grown or cloth made by it. The labour is invented in order that the idle may have the feeling of labour without its purpose, as one gives a child a toy spade because he cannot be trusted with a real one. And who pays? The room is built, cleaned, lit and kept by people who are shut in a real room every day, from necessity, for wages that do not release them. The players cannot see this. They emerge, photograph themselves, and say that they have worked together. They have not worked. They have played at working, and this play is one more way of teaching the rich to be content with idleness.",
+    "verdict": "fake struggles",
+    "score": 0.7,
+    "essay": "When men who live by the labour of others have freed themselves from all real work, they inevitably begin to feel the unbearable weight of their own idleness. To escape this emptiness, which is the necessary consequence of living at the expense of the labouring poor who cultivate the soil and build their houses, the wealthy classes invent artificial difficulties for themselves. They pay money to be locked inside rooms with fake locks and false puzzles, pretending to strive for a freedom that was never taken from them. They call this activity a game or a test of intelligence, but it is nothing other than a false imitation of real effort. A man who has ploughed a field or mended a roof knows the meaning of work, because his labour sustains life and unites him with his fellow men. The idle man who solves a contrived puzzle inside a locked chamber performs no useful service to anyone; he merely deceives himself into believing that his time has value. This practice shows the moral decay of the educated classes. Having refused to participate in the actual labour of humanity, they spend their lives inventing fake struggles, while those who feed them continue to toil in hardship.",
     "generated": "2026-12-01T18:01:33+00:00",
-    "provider": "claude",
+    "provider": "gemini",
     "scored_by": "claude/100",
-    "reread": "2026-12-01"
+    "reread": "2026-12-01",
+    "revoiced": "2026-12-03"
   },
   {
     "date": "2026-12-02",
@@ -4642,12 +4643,27 @@
     "name": "Oscar Wilde",
     "dates": "1854-1900",
     "object": "the hot shower",
-    "verdict": "a small religion",
-    "score": 9.2,
-    "essay": "Nobody sings in a cold bath. This is the whole case for the hot shower, and the Puritans never answered it. A man who stands beneath a warm rain at seven in the morning will forgive his enemies, his creditors, and occasionally his tailor. It is the one place where one is certain of being brilliant. The wit that deserts us at dinner arrives, punctual and fully dressed, the moment we are not. We compose our best letters there, and our finest retorts, and we are never so persuasive as when addressing the tiles. Unfortunately the soap seldom takes notes. The moralists complain that it is a luxury. I should be sorry if it were anything else. Necessities are what we put up with; luxuries are what we believe in. The shower has made a small religion of the ordinary morning, and its congregation is remarkably devout, though somewhat reluctant to leave. It also has the rare distinction of being honest. Water has no opinion of your reputation. It falls equally upon the poet and the plumber, and each emerges convinced that he is the more improved. One is told that the truly virtuous end with a cold rinse. I admire them enormously. I merely decline to sit beside them at breakfast.",
+    "verdict": "far superior to nature",
+    "score": 9.3,
+    "essay": "Punctuality is the thief of beauty. To rise early for duty is a concession to the tiresome. The artificial rain is far superior to the natural element. Nature merely offers damp weather and bad draughts. Artifice bestows a tropical climate upon a small glass box. In a hot deluge of one's own choosing, morality dissolves. A generous temperature makes even the most difficult temperament agreeable. Virtue thrives on discomfort, which is why it is so uninviting. Steaming water converts the most severe saint into a charming voluptuary. One enters the enclosure to wash, but remains to daydream. Cleansing is merely the pretext; indolence is the true object. Nothing softens the harshness of truth so pleasantly as steam. It allows a person to contemplate his debts with complete serenity. The world insists upon prompt action, but warm water encourages delay. Delay is the foundation of all civilised conversation with oneself. The puritans always mistook cold baths for high principle. They believed that to shiver was to purify the soul. That is a dismal error. The soul is refined only when the body is thoroughly spoiled. To step back into the cool room is the morning's only tragedy.",
     "generated": "2026-12-02T18:21:59+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-02",
+    "revoiced": "2026-12-03"
+  },
+  {
+    "date": "2026-12-03",
+    "thinker": "whitman",
+    "name": "Walt Whitman",
+    "dates": "1819-1892",
+    "object": "group chats",
+    "verdict": "nobody left out",
+    "score": 8.4,
+    "essay": "Eleven at night, the phone face-up on the pillow, and the cousins are at it again--Dolores with a photo of the casserole, Ray with the thumbs-up, Aunt Pat with the wrong thread, the baby's first tooth, a dentist's receipt, a map pin dropped on the lake. Forty-one messages since supper. I scroll up through them: a funeral notice, a joke about a hat, the date of the reunion, a recipe, the date of the reunion again. The family table, the shop floor, the church basement, the back fence--all of it now in the pocket, buzzing against the keys and the loose change. Fishing buddies; the softball team; the three sisters in three time zones; the block association with its complaint about the dumpster and the raccoons. A man in Tucson sends a picture of his tomatoes; a woman in Duluth answers with snow. Somebody types, stops, types again--the three dots going on and on. I like it. I say so plainly. The racket, the crossed talk, the voices of the clan jostling in at breakfast, on the bus, in the checkout line, at the hospital door. Mother's birthday cake, the bad news from Memphis, the good news from Memphis an hour after. Nobody is left out on the porch. Ping--and Ray again, with the thumbs-up.",
+    "generated": "2026-12-03T18:01:23+00:00",
     "provider": "claude",
     "scored_by": "claude/100",
-    "reread": "2026-12-02"
+    "reread": "2026-12-03"
   }
 ]
