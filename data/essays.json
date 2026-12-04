@@ -4708,5 +4708,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-04"
+  },
+  {
+    "date": "2026-12-04",
+    "thinker": "aurelius",
+    "name": "Marcus Aurelius",
+    "dates": "121-180",
+    "object": "reclining a seat on a plane",
+    "verdict": "a small wrong",
+    "score": 3.2,
+    "essay": "Thou hast the lever beneath thy hand. Thou mayest use it. The man behind thee has a knee, and the knee has no lever. The seat moves back a little way. That little way is all that thou gainest. It is taken from another man, who paid the same. Ask what thou art doing. Thou art buying a small ease with a stranger's room. Name it so. Do not call it a right. The seat is thine to tilt. The space was never thine to take. These are two things. Look behind thee before thou movest. See the face there. It belongs to one who breathes as thou breathest. The body wishes to lie flat. The body always wishes it. Thou art not the body. If the hours are long, they are long for him also. If thy back aches, his aches. Let that be settled first. Some will say the seat was made to recline. Some will say the knee was made to stay unharmed. Thou needest no verdict from either. Thou knowest what is fair. Ask him, if thou must lean. A word costs nothing. Refusal to speak it costs thy character. Sit upright for the meal. Sit upright when the cup is on his tray. Spare him the spilled water. A man is not measured by the angle of his rest. Keep to the plain duty. Do no small wrong to the one behind thee.",
+    "generated": "2026-12-04T18:01:17+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-04"
   }
 ]
