@@ -4672,13 +4672,14 @@
     "name": "Friedrich Nietzsche",
     "dates": "1844-1900",
     "object": "airport security",
-    "verdict": "a cheap rehearsal",
-    "score": 1.4,
-    "essay": "I took off my shoes today, and I noticed that nobody found it strange. That is the whole of the matter. A man is asked to unbuckle his belt, to lay his small possessions in a grey tray, to raise his arms like a penitent - and he does it with the face of one waiting for a tram. Obedience has become so smooth that it no longer feels like obedience. I distrust the explanation offered: safety. Safety is the cheapest word a state can buy a people with. Observe what is actually produced. Not security - no one who has stood in that queue believes the tray has ever stopped a determined man - but a rehearsal. Each traveller practises, several times a year, the posture of the suspect. He learns to be searched without anger. He learns to call this learning prudence. The officials are not the cruel ones. They are bored, which is worse; boredom is the true sovereign of the place, and it governs by the confiscated bottle of water. A little humiliation, evenly distributed, is the most economical form of rule: nobody rebels against a thing so trivial, and nobody is left untouched by it. And the herd walks on, shoeless, grateful, reassured. It has been frightened and then spared. It will thank the hand that held the knife a moment longer.",
+    "verdict": "manufacturing docility",
+    "score": 0.7,
+    "essay": "The traveller unbuckles his belt and removes his shoes without a murmur: he has found a ritual where submission is mistaken for survival. Look closely at the queue snaking through the terminal. There stands the civilised man, stripped of his leather, emptied of his iron, holding his trousers with one hand while a glass eye inspects his linen. He does not obey from fear of danger: he obeys from a craving for servitude. A creature unable to bear its own responsibility invents a thousand petty humiliations to convince itself of safety—it surrenders its blades, its liquids, its very posture, and in return receives permission to float above the earth. I distrust this solemn liturgy of the conveyor belt. It is no instrument of defence: it is a machine for manufacturing docility. The grey official at the scanner is no guardian of life: he is a priest of suspicion, administering a sacrament to those eager for control. The crowd gathers its belongings, fastens its buckles once more, and feels a quiet triumph: it believes it has secured its flight, when it has merely rehearsed its own domesticity.",
     "generated": "2026-12-03T18:54:33+00:00",
-    "provider": "claude",
+    "provider": "gemini",
     "scored_by": "claude/100",
-    "reread": "2026-12-03"
+    "reread": "2026-12-03",
+    "revoiced": "2026-12-04"
   },
   {
     "date": "2026-12-03",
@@ -4693,5 +4694,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-03"
+  },
+  {
+    "date": "2026-12-04",
+    "thinker": "russell",
+    "name": "Bertrand Russell",
+    "dates": "1872-1970",
+    "object": "influencers",
+    "verdict": "envy, carefully measured",
+    "score": 2.7,
+    "essay": "The oldest profession is not the one commonly named. Before there were harlots there was, I suspect, a man who persuaded his neighbours that the berries he ate were better than the berries they ate. The influencer is his descendant, and I do not find him new; I find him merely efficient. What he sells is not the berry. It is the suggestion that a life like his is available to anyone who buys what he is holding. He is paid, therefore, for a kind of envy, carefully measured out. The follower looks at a sunlit breakfast on a terrace and concludes, without saying so, that his own breakfast is a failure. He is mistaken; the breakfast is merely unphotographed. I should like to say that I am above this. I am not. I have admired a stranger's opinions chiefly because many other people admired them, and I have found the reason a poor one only afterwards. Fame is contagious, and the educated catch it as readily as the rest. The odd thing is that the influencer himself is usually the least free of anyone in the transaction. He must be admired every day, or he is nothing. A man who depends on the daily approval of strangers has chosen a master more exacting than any employer, and has chosen him voluntarily.",
+    "generated": "2026-12-04T10:39:39+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-04"
   }
 ]
