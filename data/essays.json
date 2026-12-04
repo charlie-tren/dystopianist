@@ -4722,5 +4722,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-04"
+  },
+  {
+    "date": "2026-12-04",
+    "thinker": "tolstoy",
+    "name": "Leo Tolstoy",
+    "dates": "1828-1910",
+    "object": "airport lounges",
+    "verdict": "harmful habit",
+    "score": 0.8,
+    "essay": "When a wealthy man enters a closed room set apart from the general assembly of travellers, he does so to separate himself from his fellow men. In this room he is offered food, drink, and soft seats, none of which he has produced by his own labour. The food is prepared and the dishes are washed by labourers who receive barely enough to live, while the man inside consumes without working. This isolation is called comfort, but it is in truth nothing other than the desire to feel superior to one's neighbours. A man who cannot sit alongside other men without demanding special privileges has already admitted that his soul is diseased by pride. The entire arrangement serves no useful purpose in human life; it does not heal the sick, it does not feed the hungry, and it does not teach truth. It exists solely to flatter the vanity of those who live by the toil of others and to hide from them the reality of their own moral corruption. To seek such separation is to deny the fundamental equality of all men, and no amount of luxury can alter the fact that it is a bad and harmful habit.",
+    "generated": "2026-12-04T23:57:10+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-04"
   }
 ]

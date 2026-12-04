@@ -75,6 +75,8 @@ Source: What Is Art? (1897, Maude translation), Project Gutenberg #64908
 - This is a witty reversal, the kind of lightness the voice excludes. Tolstoy would state the fact flatly, e.g. 'The entertainment consists in being let out at the end of the hour.' Seen in a published essay: "the whole of the entertainment is that they must get out of it" (found 2026-12-01).
 - The domestic, gently amusing analogy softens the charge. Tolstoy would assert that the labour is false and leave the contempt to the argument, without an illustrative image that entertains. Seen in a published essay: "as one gives a child a toy spade because he cannot be trusted with a real one" (found 2026-12-01).
 - The pun on 'play' is a wordplay turn that reads as clever. Tolstoy would repeat the plain word 'work' to build the indictment, without a verbal flourish. Seen in a published essay: "They have not worked. They have played at working, and this play is one more way" (found 2026-12-01).
+- The closing charge is softened into a mild, almost managerial judgement ("a bad and harmful habit"). Tolstoy would name it flatly as a sin or a lie, such as 'it is a sin against men'. Seen in a published essay: "no amount of luxury can alter the fact that it is a bad and harmful habit" (found 2026-12-04).
+- "Moral corruption" is an abstract, sermonising phrase. Tolstoy would state the concrete fact, that they are kept from seeing they live by the labour of others. Seen in a published essay: "to hide from them the reality of their own moral corruption" (found 2026-12-04).
 ## Log
 
 - 28/08/2026 - added at Charlie's request from a list of sixteen. Real prose, two passages from What Is Art? via `tools/gutenberg_shots.py`. Italic markup stripped from the quoted text.
