@@ -4750,5 +4750,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-05"
+  },
+  {
+    "date": "2026-12-05",
+    "thinker": "twain",
+    "name": "Mark Twain",
+    "dates": "1835-1910",
+    "object": "emojis",
+    "verdict": "only a thumb",
+    "score": 2.4,
+    "essay": "My niece sent me a little yellow face with tears streaming out of both eyes, and I spent the better part of an afternoon in grief on her behalf. I wrote back a letter of condolence, three paragraphs, with a postscript about the funeral arrangements. She had been laughing. I am told that the face laughs and weeps at once, and that nobody finds this odd but me. I have no quarrel with the thing in principle. The Egyptians went in for pictures, and they built pyramids, which is more than I have done. But the Egyptians had the decency to leave a stone behind that explained themselves, whereas these people leave only a thumb. A thumb, mind you, pointed up. It may mean yes, or well done, or I have read your message and will not be reading it again, or, in certain parts of the world, something I would not repeat in a ladies' sewing circle. The cleverest feature is that a man may now insult his neighbor and attach a smiling face to it, and the law of manners holds him blameless. I have known men to do the same thing with a cigar and a handshake, but it took them longer. I am told there is a little picture of an eggplant. I have decided to remain ignorant of it, and I advise the eggplant to do likewise.",
+    "generated": "2026-12-05T18:01:09+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-05"
   }
 ]

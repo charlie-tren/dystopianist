@@ -70,6 +70,7 @@ Source: Life on the Mississippi (1883), Project Gutenberg #245
 - The narrator sounds confident and analytical, decoding the film's meaning; Twain's narrator would more likely claim he is too slow to see such a point and say it in a folksy, offhand way. Seen in a published essay: "which I take to be the film's opinion of people who admire a thing chiefly when it holds still" (found 2026-11-04).
 - The clipped, measured 'cannot say' reads as polished essayist prose; a Twain reader would expect an offhand, homespun line such as 'I couldn't tell you from what.' Seen in a published essay: "I cannot say from what." (found 2026-11-27).
 - 'I will admit' is a stiff, formal confession; Twain's narrator would more naturally own up with something like 'I'll own I can't make head nor tail of a piece of it.' Seen in a published essay: "and I will admit there is a piece of this I cannot work out" (found 2026-11-27).
+- The phrasing is polished and abstract; a Twain reader would expect a plainer, more homespun way of saying the man gets off scot-free, such as 'the code of good manners lets him off scot-free.' Seen in a published essay: "the law of manners holds him blameless" (found 2026-12-05).
 ## Log
 
 - 02/09/2026 - second sample added from the same book. The first is Twain being mock-scientific; this one is the comic simile carrying an argument - "he is like your family physician, who comes and cures the mumps, and leaves the scarlet-fever behind" - which is closer to what the site asks him for, a view on a thing in front of him rather than a set-piece.
