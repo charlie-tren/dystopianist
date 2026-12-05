@@ -4764,5 +4764,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-05"
+  },
+  {
+    "date": "2026-12-05",
+    "thinker": "nietzsche",
+    "name": "Friedrich Nietzsche",
+    "dates": "1844-1900",
+    "object": "alarm clocks",
+    "verdict": "voluntary enslavement",
+    "score": 0.6,
+    "essay": "I distrust the creature needing a brass screech to summon him back to life: it is the supreme instrument of voluntary enslavement. The man incapable of commanding his own instinct must hire a mechanical tyrant to strike his pillow—a flat confession of bankrupt vitality. He fears his own nature: he prefers the violent shock of an iron hammer to the quiet burden of self-governance. Consider the logic of this bedside altar: a man buys a miniature executioner, winds its spring with his own fingers, and slumbers in peace, comforted by the certainty of his coming assault. It is not order: it is the panic of the herd made mechanical. The noble mind awakes by sovereign right: his task demands him, his instinct commands him, no gear dictates his rising. To delegate the first act of dawn to a wheel and a spring—that is to surrender the will before one has even opened one’s eyes. He seeks a master outside himself: he requires a metallic screech to justify his daily labour. The bell strikes: the slave leaps up, instantly obedient: he has traded sovereignty for punctuality, and calls his cowardice a civilised duty.",
+    "generated": "2026-12-05T23:17:21+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-05"
   }
 ]
