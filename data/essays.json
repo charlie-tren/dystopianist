@@ -4806,5 +4806,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-06"
+  },
+  {
+    "date": "2026-12-06",
+    "thinker": "montaigne",
+    "name": "Michel de Montaigne",
+    "dates": "1533-1592",
+    "object": "podcasts",
+    "verdict": "friendship counterfeited",
+    "score": 4.2,
+    "essay": "I notice that I cannot sit in a room with two voices talking and not listen, though they speak of nothing to me; and I suspect this is the whole secret of the thing, that a man will lend his ear to any conversation provided he is not asked to answer it. I have walked, so I am told by those who walk with such company, whole leagues beside persons I shall never meet, who laugh at their own jests, quarrel gently, digress, and return, and I find myself wondering whether this is friendship counterfeited or merely friendship without its expense. For in my own library, where I lived with the dead more easily than with the living, I had at least the liberty to shut the book; here the voices seem to follow a man into his kitchen and his bed, and he permits it, and even thanks them. Yet I would be a poor judge if I condemned what I half envy. Talk, in my experience, is the fittest exercise of the mind; and if these people ramble as I ramble, and confess their ignorance of what they have just pretended to know, I cannot well call them fools without calling myself one. What troubles me is only whether I listen to learn, or to avoid being alone with myself; and of that I am not yet able to say, nor do I think the voices in my ear would tell me.",
+    "generated": "2026-12-06T23:25:38+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-06"
   }
 ]
