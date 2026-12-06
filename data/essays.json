@@ -4792,5 +4792,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-06"
+  },
+  {
+    "date": "2026-12-06",
+    "thinker": "thoreau",
+    "name": "Henry David Thoreau",
+    "dates": "1817-1862",
+    "object": "the washing machine",
+    "verdict": "a poor wash",
+    "score": 2.4,
+    "essay": "My neighbor's machine stands in the shed and shakes the floor of a Tuesday as if a woodchuck had been shut up in a barrel. I stood by it a quarter of an hour and was, I confess, delighted. A tub that wrestles with its own linen, and wrings out a week's sweat of two men and a boy, while the washerwoman sits down to her tea, is a handsome thing to look upon. The suds climb the glass like the foam on a spring freshet, and I could have watched them till noon. But I have since done my sum. The machine cost him, he tells me, about sixty dollars, which at his wage of a dollar a day is two months of his shoulder to the wheel, and the shirts it washes are only the shirts he sweats in to pay for it. I wash my own at the pond in forty minutes, with a flat stone and a cake of soap that cost five cents, and the pond charges no interest. I have also the loon for company, which the machine does not furnish. He has saved his wife an afternoon, and spent her husband a season. That is a poor wash, and no rinsing will bring the trade out clean.",
+    "generated": "2026-12-06T18:01:19+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-06"
   }
 ]
