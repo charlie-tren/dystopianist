@@ -4820,5 +4820,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-06"
+  },
+  {
+    "date": "2026-12-07",
+    "thinker": "suntzu",
+    "name": "Sun Tzu",
+    "dates": "c. 544-496 BC",
+    "object": "the hot shower",
+    "verdict": "a campaign won",
+    "score": 7.6,
+    "essay": "Water that falls from above and arrives warm is a campaign won before the day begins. Treat it so. If the morning is cold, enter the water first and the tasks second. If the mind is scattered, stand under it until the mind is gathered. If the body is stiff from labour, let the heat reach the shoulders and the back before anything else. There are three kinds of hour at the shower. The hour of waking, the hour of return, and the hour of sleeplessness. In the first, be brief; the day is waiting and does not forgive delay. In the second, stay; the dust of the road and the weight of other men's demands are to be washed away together. In the third, stay longer, and let no plan be made there. If the heat is too great, the skin is punished and the head grows dull. If it is too weak, the body shrinks and the hour is wasted. Set it where a man can stand without flinching and without sighing. Water finds its level; the body does the same. Do not let the supply run unwatched. A spring that is drained without thought is soon dry. Take what is needed and close the flow. Leave the chamber warm for the one who follows, and the household will keep good order.",
+    "generated": "2026-12-07T02:32:29+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-07"
   }
 ]
