@@ -4834,5 +4834,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-07"
+  },
+  {
+    "date": "2026-12-07",
+    "thinker": "thoreau",
+    "name": "Henry David Thoreau",
+    "dates": "1817-1862",
+    "object": "Wikipedia",
+    "verdict": "a cheap ramble",
+    "score": 3.6,
+    "essay": "I went in last night to learn the date of the ice-out on Walden and came away at midnight knowing the gauge of the Fitchburg Railroad, the life of a Belgian cyclist, and the taxonomy of the pill-bug. I had meant to spend one minute and spent three hours and ten minutes, which at the rate I once earned surveying, seventy-five cents the day of ten hours, comes to something over three cents. A cheap ramble, you will say. But I have walked from my door to Fair Haven, six miles out and back, for less of my evening, and returned with a hen-hawk and a wet foot to show for it, and neither of them was written by anybody. I do not deny the delight. Here are some millions of articles, mostly mended by strangers who ask no wages, as the bobolinks mend the meadow in June without a subscriber among them. It is a commons, and I honor a commons. Yet I notice that every page is a footpath to ten more, and that I who set out for a single fact am led like an ox by the nose-ring of blue words, each promising to be the last. The ice went out, I found, on the twenty-second of April, according to a footnote. I might have learned as much from the pond, had I stood there. It would have cost me the morning, and been cheap.",
+    "generated": "2026-12-07T18:01:32+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-07"
   }
 ]
