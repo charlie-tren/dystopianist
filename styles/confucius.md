@@ -92,6 +92,8 @@ exists - a guess about a failure is worth much less than a quotation of it.
 - Portraits are a modern-feeling referent outside the ordinary and seasonal imagery of the period; a reader of Confucius would expect something from daily life, such as men arranging their dress or their words before a meal or a visit. Seen in a published essay: "I have seen men arrange their portraits with great care" (found 2026-11-27).
 - The frame is not "The Master said" as the voice requires; it is a narrator's "afterwards he said", so the reported speech breaks the specified formula. A reader of Confucius would expect "The Master said, '...'". Seen in a published essay: "and afterwards he said, 'For the first half of it" (found 2026-11-28).
 - A machine is a modern referent outside the ordinary and seasonal imagery the voice calls for; a reader of Confucius would expect the point made through a daily human image, such as a teacher's rod, a cart, or a meal. Seen in a published essay: "or they were made to know it by a machine that would not work" (found 2026-11-28).
+- "No different" is an absolute equality claim; the voice would grade the likeness by degree (e.g. "in this he is little different from the rest of us"). Seen in a published essay: "in this he is no different from the rest of us" (found 2026-12-08).
+- This is a flat identity declaration where the voice would set the two cases in graded parallel clauses, as in the 'ease it and look into it / ease it and look away' passage. Seen in a published essay: "To take away the sting of grief is not the same as to take away the cause of it" (found 2026-12-08).
 ## Log
 
 - 11/09/2026 - added at Charlie's request alongside Sun Tzu. Two real samples from
