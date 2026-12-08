@@ -4848,5 +4848,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-07"
+  },
+  {
+    "date": "2026-12-08",
+    "thinker": "woolf",
+    "name": "Virginia Woolf",
+    "dates": "1882-1941",
+    "object": "escape rooms",
+    "verdict": "marvellous illusion",
+    "score": 7.8,
+    "essay": "Let us consider the heavy brass key lying beside a brass candlestick on a green baize table. A turn of the wrist, a solid click in the keyhole, and four people find themselves marooned in a parlour where every book spine is a secret and every framed print hides a dial. How eagerly we throw off the tedious freedom of the street outside to submit to this manufactured urgency! The ticking clock above the mantelpiece does not measure real time, which creeps and dawdles without purpose; it measures a neat, artificial panic that binds us to our companions with a sudden, fierce intimacy. We scramble for misplaced letters, scrutinise the pattern of a faded rug, and exchange hurried theories with the intensity of conspirators. The pleasure lies not in the cleverness of the locks, but in the marvellous illusion that life possesses a single, discoverable mechanism. Outside, our days drift away in loose threads and half-finished gestures, unmastered and chaotic. Here, for one deliberate hour, the world narrows to a set of visible clues, where patience is rewarded and every shadow conceals an answer waiting to be turned. When the final latch springs open, the cool air of the corridor touches our flushed cheeks like a sharp awakening.",
+    "generated": "2026-12-08T05:42:16+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-08"
   }
 ]
