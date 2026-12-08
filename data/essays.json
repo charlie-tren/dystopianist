@@ -4876,5 +4876,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-08"
+  },
+  {
+    "date": "2026-12-08",
+    "thinker": "dickens",
+    "name": "Charles Dickens",
+    "dates": "1812-1870",
+    "object": "reclining a seat on a plane",
+    "verdict": "unapologetic descent",
+    "score": 1.5,
+    "essay": "I have been struck in the face, in the dark, over the Atlantic, by a stranger's head. Not a blow, mark you, but a descent; a slow, mechanical, unapologetic descent, as of a portcullis let fall upon a besieged and starving garrison, the garrison being my knees, and the besieger a gentleman whom I had never been introduced to and now never wished to be. He had pressed a button. That was the whole of his guilt, and the whole of his defence. He had pressed a button, and the Universe, it appeared, was bound to make way. What a contrivance! What a monument to the human talent for taking an inch and calling it a right! Here is a seat that travels backward some six inches, and in travelling, annexes the whole of my dinner, my newspaper, my elbows, and my tolerable opinion of mankind. The tray before me, bearing a small hot chicken in a foil coffin, tilts toward my waistcoat like a drunkard seeking a friend. And who is answerable? Not the reclining gentleman; he is asleep, and innocent as a dumpling. Not the company, who sold us both the same cubic yard of air and smiled. I say the fault lies with those who devised a luxury for one man out of the misery of another, and charged us each for it.",
+    "generated": "2026-12-08T18:01:08+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-08"
   }
 ]

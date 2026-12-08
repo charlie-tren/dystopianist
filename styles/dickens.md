@@ -61,6 +61,7 @@ Source: The Uncommercial Traveller (1860-69), Project Gutenberg #914
 - A reader of Charles Dickens would have expected more passionate language, such as 'where the boundaries between solace and duplicity are perpetually obscured, shrouded in a impenetrable veil of uncertainty' Seen in a published essay: "where the lines between relief and deception are constantly blurred" (found 2026-10-14).
 - Minor: this is a conventional personification that stays vague. A Dickens narrator would more likely pin the fog to a concrete, absurd comic image, as he does with the wire and the 'bloodless vegetable'. Seen in a published essay: "as if the very fog had told him a joke" (found 2026-10-19).
 - Article error: 'a omnibus' should be 'an omnibus'. A Dickens narrator writing in the period would not make this slip, and it jars against the otherwise period-correct prose. Seen in a published essay: "the length of a omnibus" (found 2026-10-27).
+- The simile is a stock idiom rather than a disproportionate, absurd comparison; a Dickens narrator would pin the sleeper to a concrete, grotesque image, as he does with the tray's 'drunkard seeking a friend'. Seen in a published essay: "Not the reclining gentleman; he is asleep, and innocent as a dumpling." (found 2026-12-08).
 ## Log
 
 - 26/08/2026 - added. Samples pulled verbatim from The Uncommercial Traveller (1860-69), Project Gutenberg #914 via tools/gutenberg_shots.py.
