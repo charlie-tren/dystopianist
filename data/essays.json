@@ -4918,5 +4918,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-09"
+  },
+  {
+    "date": "2026-12-09",
+    "thinker": "adams",
+    "name": "Douglas Adams",
+    "dates": "1952-2001",
+    "object": "dating apps",
+    "verdict": "shopper and stock",
+    "score": 2.2,
+    "essay": "The central achievement of the dating app is that it has made it possible to reject four hundred strangers before lunch, a feat that previously required a lifetime, a small town, and a certain amount of luck with the weather. This is generally described as choice. It would be more accurate to describe it as an enormous room in which everyone is simultaneously the shopper and the stock, and in which the only item anyone has ever been seen to leave with is a slight and growing suspicion that the shelves must go back further than they do. The mechanism is admirable in its way. A person is reduced to six photographs and a sentence about enjoying travel, which is then compared against several thousand other people who have also been reduced to six photographs and a sentence about enjoying travel. The system finds this encouraging. Matches are made, in the sense that two people each agree to the idea of the other, and a conversation begins, and it runs for nine days on the subject of what each of them does for a living, and then it stops, with no one having been unkind and no one able to say why. The app, meanwhile, is working perfectly. Its purpose is to be used, and it is used. Anyone who found a partner and deleted it would be, from its point of view, a malfunction.",
+    "generated": "2026-12-09T18:01:10+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-09"
   }
 ]

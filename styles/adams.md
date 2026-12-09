@@ -67,6 +67,7 @@ Source: pastiche written for this repo (still in copyright)
 - The debt comparison is an abstract figurative leap with no logic behind it; Adams would have kept to the literal mechanics of the queue (unplayed episodes, the arithmetic of hours) and let the absurdity emerge from that. Seen in a published essay: "in a queue of such patient size that it has begun to resemble a debt" (found 2026-11-18).
 - The line ends on a tidy verbal turn ("only of being wet") that works as a zinger; Adams would have let the absurdity come from the logic of the river analogy, not from a neat word-swap at the end of the sentence. Seen in a published essay: "nobody has ever accused a river of being unreliable, only of being wet" (found 2026-12-05).
 - The ouroboros image is a stock metaphor, and "put on weight" is a quip tacked onto it; Adams would have followed the snake's situation through its literal consequences, not added a punchline to a familiar figure. Seen in a published essay: "The snake has been fed its own tail and has put on weight." (found 2026-12-05).
+- The weather has no logical bearing on rejecting strangers, so the line reads as a random whimsical add-on; Adams would have tied the qualifier to the mechanics of the process, as the shopping-room image does. Seen in a published essay: "a certain amount of luck with the weather" (found 2026-12-09).
 ## Log
 
 - 28/08/2026 - added at Charlie's request from a list of sixteen. In copyright, so both samples are pastiche.
