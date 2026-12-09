@@ -4904,5 +4904,19 @@
     "provider": "gemini",
     "scored_by": "claude/100",
     "reread": "2026-12-09"
+  },
+  {
+    "date": "2026-12-09",
+    "thinker": "ephron",
+    "name": "Nora Ephron",
+    "dates": "1941-2012",
+    "object": "Wikipedia",
+    "verdict": "winning, and wrong",
+    "score": 3.2,
+    "essay": "I looked myself up at two in the morning, which is when people do these things, in my robe, with a bowl of Breyers coffee ice cream going soft next to the laptop. I had been told there was an entry. There was. It said I was born in New York, which I was, and that I had gone to Wellesley, which I had, and then it said something about my second marriage that was wrong in a way so small and so specific that I could not stop looking at it. A date. One date. I knew who had put it there, or I decided I did, which is worse. I did not fix it. I want that on the record. I typed three sentences to myself about sources and then closed the window, because fixing it would mean I cared, and I would have to sign in, and somebody named Gryphon42 would undo it by breakfast. The thing is, I use it constantly. I used it last week to find out who played the neighbor on a television show I did not even like. It took eleven seconds. I felt nothing, no gratitude, no shame, which is how you know a thing has won. The date is still wrong. My mother would have known the right one. She kept all of it in her head, and now it is nowhere.",
+    "generated": "2026-12-09T05:43:54+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-09"
   }
 ]
