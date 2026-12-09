@@ -4890,5 +4890,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-08"
+  },
+  {
+    "date": "2026-12-09",
+    "thinker": "nietzsche",
+    "name": "Friedrich Nietzsche",
+    "dates": "1844-1900",
+    "object": "Titanic (1997)",
+    "verdict": "herd sentimentality",
+    "score": 0.8,
+    "essay": "The modern audience demands that disaster be converted into a nursery rhyme: the grandest catastrophe serves merely as a backdrop for the romance of clerks. An empire of steel, built by human pride, plunges into the freezing ocean—yet the spectator is directed to weep only for a boy surrendering his wooden plank. This is the triumph of herd sentimentality over tragic greatness. The sheer, indifferent cruelty of nature—the iceberg, the frozen night—is reduced to a trivial obstacle in a bourgeois courtship. The film flatters the viewer with a cheap simulation of nobility: the pauper dies on command, allowing the survivor to cherish her trinkets in comfort. Tragic necessity is thus stripped of its terror and replaced by pity. The audience cannot endure the dreadful majesty of annihilation: it seeks a pretext to indulge its own weeping impotence. The vessel collapses into the dark, yet the spectator departs unharmed, persuaded that a fleeting sentiment has conquered the sea. Nature reveals man's utter fragility: the theatre transforms his ruin into a lullaby.",
+    "generated": "2026-12-09T02:42:12+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-09"
   }
 ]
