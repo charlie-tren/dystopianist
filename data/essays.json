@@ -4932,5 +4932,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-09"
+  },
+  {
+    "date": "2026-12-10",
+    "thinker": "ephron",
+    "name": "Nora Ephron",
+    "dates": "1941-2012",
+    "object": "audiobooks",
+    "verdict": "loaves-and-fishes miracle",
+    "score": 6.7,
+    "essay": "I listened to the whole of Middlemarch in the Saks Fifth Avenue parking garage on Fifty-seventh Street, because I could not bear to turn it off and go upstairs to return a cardigan. This is the sort of thing I now say out loud at dinner as though it were a virtue. It is not a virtue. It is a woman sitting in a Volvo wagon with the engine off, being read to by an Englishwoman named Juliet Stevenson, who does Mr. Casaubon so well that I wanted to leave him myself. Here is what I have decided. Listening is not reading. Anyone who says it is has never skipped a paragraph. You can't skip. You can't flip ahead to see if the dog lives. You can't even be bored in your own way, at your own speed; you are bored at hers. Somebody else has decided where the commas go, and she has decided it with feeling. And yet I do the dishes now. I have done the dishes every night for a month, which in my house is a miracle on the order of the loaves and fishes. I walk the reservoir in Central Park with a man reading me Trollope. I have lost eleven minutes here and there to crying at a sentence while a stranger with a Labrador pretended not to see. My mother read to me every night until I was nine, and then, one night, she stopped, and neither of us mentioned it.",
+    "generated": "2026-12-10T06:55:05+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-10"
   }
 ]
