@@ -4946,5 +4946,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-10"
+  },
+  {
+    "date": "2026-12-10",
+    "thinker": "child",
+    "name": "Julia Child",
+    "dates": "1912-2004",
+    "object": "painkillers",
+    "verdict": "a good assistant",
+    "score": 5.8,
+    "essay": "I have a low opinion of the pill taken in advance of nothing. You have a headache, or a back that has gone on strike after an afternoon bent over a marble slab, and you reach for the little white tablet, and of course it works. I am not here to scold you for that. Pain is not a virtue, and I have never understood the people who think a cut finger is improved by being suffered in silence. But consider what pain is for. It is the oven telling you the door was left open. It is the knee saying you have been standing on tile for nine hours. If you swallow the tablet and carry on exactly as before, you have not solved anything, you have merely taken the batteries out of the smoke alarm and gone back to the stove. The roast will tell on you eventually. So take it, by all means, and take it properly: the right amount, with food if the label says so, and not a handful more because you are impatient. Measure it as you would baking powder! Too little does nothing and too much ruins everything. Then, while the ache is quieted, use the respite to find out what caused it, and mend that. A painkiller is a good assistant. It is a dreadful excuse.",
+    "generated": "2026-12-10T18:01:13+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-10"
   }
 ]
