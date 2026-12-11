@@ -4960,5 +4960,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-10"
+  },
+  {
+    "date": "2026-12-11",
+    "thinker": "aurelius",
+    "name": "Marcus Aurelius",
+    "dates": "121-180",
+    "object": "influencers",
+    "verdict": "poorer second life",
+    "score": 2.4,
+    "essay": "Thou wishest to be seen. Admit it. Thou wishest also to be thought wise, and kind, and at ease. The man who is followed by thousands has thousands who watch him. He does not have thousands who know him. Learn the difference. He lives his day twice. Once he lives it, and once he arranges it for others. The second life is poorer. He praises a thing he has been paid to praise. Thou knowest what that is. Call it by its name. He wants thee to desire what he holds. Examine the desire. Ask whose it was before he spoke. The crowd gives him its attention today. It will give it to another tomorrow. This is the nature of a crowd. Do not envy him. Envy would make thee his servant. Do not despise him either. He is a man who has mistaken a mirror for a friend. What is thy own work? Do it where no one sees. Judge it by whether it is well done. A good act needs no witness. A true word needs no count of those who heard it. Let no stranger's praise move thee. Let no stranger's silence trouble thee. Return to the task.",
+    "generated": "2026-12-11T08:33:33+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-11"
   }
 ]
