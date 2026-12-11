@@ -4974,5 +4974,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-11"
+  },
+  {
+    "date": "2026-12-11",
+    "thinker": "tolstoy",
+    "name": "Leo Tolstoy",
+    "dates": "1828-1910",
+    "object": "chatbots",
+    "verdict": "counterfeits of speech",
+    "score": 0.9,
+    "essay": "When a man speaks to another man, he transmits his thought and feeling so that both may realise their shared brotherhood and work together for the good of all. Speech has no other purpose than this moral union of men. But the idle educated classes, having long abandoned useful physical labour and having turned speech into a game for their own amusement, have now devised machines to generate words without a human soul. These printed words, produced by mechanical means at the expense of thousands of workers whose labour provides the electricity and factories, contain no thought, no feeling, and no truth whatever. They are merely counterfeits of human speech. The educated man who sits before such a machine and asks it to think or write for him does so because he wishes to shirk the duty of his own mind, just as he uses the labour of peasants to shirk the duty of his own hands. He receives no wisdom from it, because wisdom can come only from a heart that suffers and loves, and a machine suffers nothing and loves no one. It is a lie, and those who use it do so to deceive themselves and to avoid truth.",
+    "generated": "2026-12-11T10:56:10+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-11"
   }
 ]

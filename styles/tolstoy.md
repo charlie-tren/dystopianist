@@ -77,6 +77,8 @@ Source: What Is Art? (1897, Maude translation), Project Gutenberg #64908
 - The pun on 'play' is a wordplay turn that reads as clever. Tolstoy would repeat the plain word 'work' to build the indictment, without a verbal flourish. Seen in a published essay: "They have not worked. They have played at working, and this play is one more way" (found 2026-12-01).
 - The closing charge is softened into a mild, almost managerial judgement ("a bad and harmful habit"). Tolstoy would name it flatly as a sin or a lie, such as 'it is a sin against men'. Seen in a published essay: "no amount of luxury can alter the fact that it is a bad and harmful habit" (found 2026-12-04).
 - "Moral corruption" is an abstract, sermonising phrase. Tolstoy would state the concrete fact, that they are kept from seeing they live by the labour of others. Seen in a published essay: "to hide from them the reality of their own moral corruption" (found 2026-12-04).
+- The counterfeit/coin metaphor softens the charge; Tolstoy would state it literally, e.g. 'They are not speech at all.' Seen in a published essay: "They are merely counterfeits of human speech." (found 2026-12-11).
+- The labouring poor are left as vague 'workers' rather than named concretely as the peasants who grow the bread and do the physical labour, which is the spec's central accusation. Seen in a published essay: "at the expense of thousands of workers whose labour provides the electricity and factories" (found 2026-12-11).
 ## Log
 
 - 28/08/2026 - added at Charlie's request from a list of sixteen. Real prose, two passages from What Is Art? via `tools/gutenberg_shots.py`. Italic markup stripped from the quoted text.
