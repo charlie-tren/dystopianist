@@ -5016,5 +5016,19 @@
     "provider": "gemini",
     "scored_by": "claude/100",
     "reread": "2026-12-12"
+  },
+  {
+    "date": "2026-12-12",
+    "thinker": "russell",
+    "name": "Bertrand Russell",
+    "dates": "1872-1970",
+    "object": "anaesthesia",
+    "verdict": "mercy increased accordingly",
+    "score": 7.4,
+    "essay": "My grandmother's generation could remember operations performed on men who were awake. The surgeon's chief virtue then was speed; a good man could take off a leg in under a minute, and was admired for it as we admire a fast typist. It is worth remembering this when we hear that the nineteenth century lacked compassion. It lacked chloroform, which is a different deficiency. I have never been able to believe that moral progress is as large as we flatter ourselves. Men of every age have disliked pain in others about as much as they could afford to. What changes is the price. When a kindness costs nothing, almost everybody practises it; when it costs a patient's screaming, a surgeon's nerves and a second assistant, it is mostly postponed. Anaesthesia lowered the price of mercy, and mercy increased accordingly. I draw no flattering conclusion about human nature from this; I draw a practical one. There is a stranger point. The patient who goes under has, for an hour, no opinions, no fears and no self. He returns without having missed them. A man who regards his own consciousness as the most precious thing he owns might find this disturbing. I find it mildly instructive. The thing was absent and nothing was lost, which suggests it is less indispensable than we suppose.",
+    "generated": "2026-12-12T11:04:31+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-12"
   }
 ]
