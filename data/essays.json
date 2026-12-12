@@ -5030,5 +5030,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-12"
+  },
+  {
+    "date": "2026-12-12",
+    "thinker": "austen",
+    "name": "Jane Austen",
+    "dates": "1775-1817",
+    "object": "LinkedIn",
+    "verdict": "perpetual felicitation",
+    "score": 2.4,
+    "essay": "Mrs. Harcourt's nephew, who had been three months without a situation, was thought by the whole neighbourhood to be very much improved in his prospects, for he had taken to announcing himself, at regular intervals, as delighted and humbled by the kindness of persons he could scarcely be said to know. His acquaintance, which had formerly been confined to a single street and the persons who regularly walked it, now extended to some thousands, of whom he could name perhaps a dozen, and of those dozen not one who had ever dined with him. He wrote, however, to all of them alike, and with a warmth that no particular affection could have rendered more general. I do not say the invention is without use. A young man of small fortune and large connexions may be glad of any means by which his merits are carried into rooms he cannot himself enter; and there is nothing unreasonable in wishing one's talents to be known, provided somebody else has the trouble of knowing them. But the custom is that every person must congratulate every other upon every appointment, however slight, and must be congratulated in return, so that a whole company of strangers is kept in a state of perpetual felicitation, and a man may be promoted on Monday and applauded by Tuesday without the smallest alteration in his character. Mrs. Harcourt, who read his letters aloud, pronounced them very elegant. Her nephew is still without a situation.",
+    "generated": "2026-12-12T18:01:05+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-12"
   }
 ]
