@@ -5002,5 +5002,19 @@
     "provider": "gemini",
     "scored_by": "claude/100",
     "reread": "2026-12-11"
+  },
+  {
+    "date": "2026-12-12",
+    "thinker": "dickinson",
+    "name": "Emily Dickinson",
+    "dates": "1830-1886",
+    "object": "Shrek (2001)",
+    "verdict": "rude affection",
+    "score": 8.4,
+    "essay": "To prefer the mud to the velvet is an old obstinacy. Here the monster keeps his solitude in a ditch, and we are asked to admire his garlic. A small lord in a cardboard castle wishes the world trimmed like a hedge—he will buy his beauty from a tailor and banish the awkward creatures to the bog. But the picture takes the lord’s porcelain girl and turns her green by sunset. It is an impudent work. The light in it is not sun but glass, polished till the grass shines like paraffin. Yet it demands a rude affection. We must laugh when the donkey speaks and praise the dragon for her sudden taste in swine. A tale used to leave us with a crown and a gilded shoe; this one leaves us in the mire, singing. I found the vulgarity quite absolute—and strangely hospitable. It treats perfection as a deformity. When the princess keeps her warts and marries the swamp, the fable turns its back upon the parlor. The mind is told to put down its linen handkerchief and take up the toad.",
+    "generated": "2026-12-12T08:48:09+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-12"
   }
 ]
