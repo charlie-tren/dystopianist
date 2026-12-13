@@ -5072,5 +5072,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-13"
+  },
+  {
+    "date": "2026-12-13",
+    "thinker": "dickinson",
+    "name": "Emily Dickinson",
+    "dates": "1830-1886",
+    "object": "influencers",
+    "verdict": "a frugal trade",
+    "score": 1.4,
+    "essay": "To hold one's cheek against the glass until the town believes it pink is a frugal trade. I have seen the smile offered like a saucer of sweet milk to a hundred cats—none of them ours. It must be tiring to keep the parlor lit for guests who never cross the sill, yet throng the fence to see if the candle burns. A neighbor sells her morning quiet for a thimbleful of eyes, then wonders why the room goes dark when the sun is high. She shows her loaf before the crust is browned; she wears her best silk to sit alone in the pantry, hoping a stranger might glimpse the hem through the keyhole. Notice is a heavy bonnet. It pinches the forehead, but the wearer dare not slip the ribbon lest the crowd forget the shape of her head. I prefer the robin’s method—he sings his small stanza to the clover, not asking if the ox approves the tune. To live in a mirror is to be twice as busy and half as warm.",
+    "generated": "2026-12-13T18:02:04+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-13"
   }
 ]
