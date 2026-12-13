@@ -5058,5 +5058,19 @@
     "provider": "gemini",
     "scored_by": "claude/100",
     "reread": "2026-12-13"
+  },
+  {
+    "date": "2026-12-13",
+    "thinker": "proust",
+    "name": "Marcel Proust",
+    "dates": "1871-1922",
+    "object": "the hot shower",
+    "verdict": "a curious luxury",
+    "score": 7.2,
+    "essay": "What first astonishes me, standing under it before I am properly awake, is not the warmth itself, which any bath could have promised, but the manner in which the water refuses to be a single thing: it arrives as a thousand separate threads, each one struck hot on my shoulder blades with the small, distinct insistence of a finger tapping a window, and yet it composes, within a minute, one continuous garment of heat, as a crowd of strangers in a theatre, each coughing and shifting on his own account, will nonetheless be gathered by the lowering of the lights into a single attentive body whose breathing one can almost hear. I had imagined that cleanliness was the purpose of the thing. But the purpose, I now see, is the half-minute in which no one can reach me; the glass door clouds over like a pane in a house where someone has just been ill, the mirror withdraws its opinion of my face, and the mind, deprived of the street and its engagements, begins to produce its sentences with a freedom it never has at the desk, where each phrase is watched by the one before it. It is a curious luxury, this solitude paid for by the cubic metre, and I notice that my best ideas die of cold the instant the tap is turned, as though they had been merely the steam's, borrowed and not mine, and lingering a moment on the towel in the shape of a conclusion I can no longer quite read.",
+    "generated": "2026-12-13T09:06:07+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-13"
   }
 ]
