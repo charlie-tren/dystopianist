@@ -5044,5 +5044,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-12"
+  },
+  {
+    "date": "2026-12-13",
+    "thinker": "wilde",
+    "name": "Oscar Wilde",
+    "dates": "1854-1900",
+    "object": "escape rooms",
+    "verdict": "confession of boredom",
+    "score": 1.1,
+    "essay": "The modern world has achieved the extraordinary feat of making captivity expensive. For centuries, civilised people spent vast fortunes attempting to get out of prison. Today, the middle classes pay handsomely for the privilege of being locked inside one. It is a charmingly perverse habit. To lock a door from the inside is an act of privacy. To pay a stranger to lock it from outside is a confession of boredom. Humanity has always confused difficulty with importance. A puzzle is only a conversation without any style. Searching for brass keys in a fake bookcase is a dreadful waste of time. An afternoon is far better spent gossiping in a parlour. One is told that these small dungeons foster cooperation among friends. Yet nothing destroys a friendship so quickly as watching a companion struggle with a padlock. True genius consists in escaping one’s obligations, not a wooden box. Faced with a locked door, the only civilised response is to wait for tea. Freedom is far too precious to be treated as a game. If people insist on locking themselves away, one hopes they leave their dull habits outside.",
+    "generated": "2026-12-13T06:53:41+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-13"
   }
 ]
