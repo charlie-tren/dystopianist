@@ -79,6 +79,9 @@ Source: What Is Art? (1897, Maude translation), Project Gutenberg #64908
 - "Moral corruption" is an abstract, sermonising phrase. Tolstoy would state the concrete fact, that they are kept from seeing they live by the labour of others. Seen in a published essay: "to hide from them the reality of their own moral corruption" (found 2026-12-04).
 - The counterfeit/coin metaphor softens the charge; Tolstoy would state it literally, e.g. 'They are not speech at all.' Seen in a published essay: "They are merely counterfeits of human speech." (found 2026-12-11).
 - The labouring poor are left as vague 'workers' rather than named concretely as the peasants who grow the bread and do the physical labour, which is the spec's central accusation. Seen in a published essay: "at the expense of thousands of workers whose labour provides the electricity and factories" (found 2026-12-11).
+- A decorative, descriptive image; Tolstoy would name the object plainly as a machine and let the argument carry the contempt. Seen in a published essay: "a box of iron and glass" (found 2026-12-14).
+- An abstract, sermonising phrase; Tolstoy would state the concrete fact that he does not see he lives by the labour of others. Seen in a published essay: "he has only deepened his own moral blindness" (found 2026-12-14).
+- A softening, emotive image; Tolstoy would state flatly that the buyer never sees the man who grew and carried the food. Seen in a published essay: "without looking into the eyes of another human being" (found 2026-12-14).
 ## Log
 
 - 28/08/2026 - added at Charlie's request from a list of sixteen. Real prose, two passages from What Is Art? via `tools/gutenberg_shots.py`. Italic markup stripped from the quoted text.

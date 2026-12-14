@@ -5100,5 +5100,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-14"
+  },
+  {
+    "date": "2026-12-14",
+    "thinker": "tolstoy",
+    "name": "Leo Tolstoy",
+    "dates": "1828-1910",
+    "object": "self-checkout machines",
+    "verdict": "a direct lie",
+    "score": 1.1,
+    "essay": "When a man approaches a machine to take for himself the bread grown by the peasant and processed by the worker, he pretends that he is performing his own labour. He scans the package, moves his hands, and believes he has earned his meal by this simple motion, while in truth he has done no work at all. The entire purpose of this arrangement is to allow those who do not farm the land or toil in the fields to purchase the fruits of real physical labour without looking into the eyes of another human being. The wealthy and the idle wish to remove the last remaining moment in which they are forced to acknowledge the worker whose service makes their life possible. By replacing the living servant with a box of iron and glass, a man avoids the discomfort of seeing the poverty and weariness of those who serve him. He imagines he has become independent, but he has only deepened his own moral blindness. A man who buys his food in this manner participates in a direct lie, for he pretends that his sustenance comes from his own mechanical action rather than from the sweat and suffering of the labouring poor who produced it.",
+    "generated": "2026-12-14T09:31:11+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-14"
   }
 ]
