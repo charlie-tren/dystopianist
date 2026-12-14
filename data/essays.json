@@ -5114,5 +5114,19 @@
     "provider": "gemini",
     "scored_by": "claude/100",
     "reread": "2026-12-14"
+  },
+  {
+    "date": "2026-12-14",
+    "thinker": "dickens",
+    "name": "Charles Dickens",
+    "dates": "1812-1870",
+    "object": "airport security",
+    "verdict": "insult, not precaution",
+    "score": 2.4,
+    "essay": "I have lately seen a Bishop take off his shoes. I set it down plainly, because I wish it to be remembered: a Bishop, in his stockings, before a congregation of strangers, holding his trousers up with one hand and offering his pocket-knife, which was an apple-knife, to a young man who regarded it as a cannon. Nobody laughed. That is the marvel of the thing. Nobody laughed, nobody wept, nobody protested; we shuffled forward in our socks, a whole nation of the unshod, like pilgrims to some shrine where the saint is a grey plastic tray. I will say nothing against precaution. I say a great deal against the temper that has made precaution a sermon and the traveller its sinner. Observe the tray. It receives my watch, my belt, my spectacles, my small change, and a little bottle of lavender water, which is condemned and executed on the spot, as though it had been caught conspiring. Observe the gentleman who prods it, sullen as an undertaker kept from his dinner, and who addresses me, a man of fifty years' good character, as if I were a parcel mislaid by the Post Office. What is the remedy? Civility, sir, civility! Search me, if you must; but do not, in searching, insult me.",
+    "generated": "2026-12-14T18:01:10+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-14"
   }
 ]
