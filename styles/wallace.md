@@ -63,6 +63,8 @@ Source: pastiche written for this repo (still in copyright)
 - A tidy, self-contained epigram that closes the paragraph neatly; Wallace would let the observation spiral or qualify itself rather than land it as a polished line. Seen in a published essay: "It is company with the invoice removed." (found 2026-11-05).
 - This is a clean, self-contained aphorism that lands without qualification; Wallace would let the observation spiral or complicate itself rather than close on a neat epigram. Seen in a published essay: "I have muted it, which is a verb that lets you feel you have done something." (found 2026-11-13).
 - The self-indictment is a tidy antithesis that resolves the paragraph; Wallace would leave the sincerity messier and let the narrator keep watching himself past the final clause. Seen in a published essay: "I wanted, I think, to be the kind of person who is simply in there, easily, and I am instead a man drafting a hydrangea joke." (found 2026-11-13).
+- The self-indictment resolves cleanly in a neat antithesis; Wallace would keep the narrator watching himself past the final clause, with the sincerity messier and less tidily landed. Seen in a published essay: "It is the only object in the room that believes I meant what I said at 11 p.m., and I am, apparently, not worthy of that faith." (found 2026-12-14).
+- The loan conceit is worked out and closed as a polished metaphor; Wallace would let the figure spiral or qualify itself rather than resolve into a witty equivalence. Seen in a published essay: "The snooze is a loan from someone who will not be able to refuse repayment, and I am both parties" (found 2026-12-14).
 ## Log
 
 - 25/08/2026 - migrated from config/thinkers.yaml; Avoid list seeded from the first batch.

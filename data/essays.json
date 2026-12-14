@@ -5086,5 +5086,19 @@
     "provider": "gemini",
     "scored_by": "claude/100",
     "reread": "2026-12-13"
+  },
+  {
+    "date": "2026-12-14",
+    "thinker": "wallace",
+    "name": "David Foster Wallace",
+    "dates": "1962-2008",
+    "object": "alarm clocks",
+    "verdict": "not my enemy",
+    "score": 6.4,
+    "essay": "Mine is a Sony Dream Machine, the kind with red numerals about the height of a thumb, and it is set for 6:40, which is not a number I chose so much as a number I arrived at by subtracting. Twenty minutes for the shower. Ten for the coffee I will not finish. Eleven for the drive, plus the nine I have learned to add for the school bus on Garrity Street. The 6:40 is the output of a small, grim arithmetic, and I want to say that the alarm is merely reporting it. But that is not quite true either. Here is what actually happens. At 6:40 it goes off, and I hit the bar on top, which grants nine minutes, and I experience those nine minutes as a gift. Nobody gave them to me. I gave them to myself, in advance, by lying to myself the night before about what the morning's version of me would tolerate. The snooze is a loan from someone who will not be able to refuse repayment, and I am both parties, and I keep taking it out anyway, three, four times, the red 6:49 turning into 6:58 with the brisk indifference of a bank. I used to think the clock was my enemy. It isn't. It is the only object in the room that believes I meant what I said at 11 p.m., and I am, apparently, not worthy of that faith.",
+    "generated": "2026-12-14T07:03:37+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-14"
   }
 ]
