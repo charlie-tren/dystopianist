@@ -67,6 +67,9 @@ Source: pastiche written for this repo (still in copyright)
 - 'They' is a vague, unidentified defender. Bourdain would name the specific app, company, or person making the claim, and quote it, rather than gesture at an anonymous crowd. Seen in a published essay: "Text is cold, they say, and the little faces put the heat back." (found 2026-11-10).
 - The DMV rubber-stamp simile is a generic comic comparison. A kitchen or a specific real office with its actual stamp and clerk would ground it in observed detail, as the voice requires. Seen in a published essay: "with all the warmth of a rubber stamp at the DMV" (found 2026-11-10).
 - 'The digital age' is stock essayist phrasing. The garnish lens is good, but Bourdain would tie it to a concrete kitchen moment or a named platform rather than a period abstraction. Seen in a published essay: "It is the garnish of the digital age" (found 2026-11-10).
+- Generic prop with no brand or real detail; a Bourdain sentence would name the actual journal or the cleaner and the product he uses on it. Seen in a published essay: "wipes down the fake leather journal" (found 2026-12-15).
+- Vague pay figure; the voice wants the actual number, the city's rate, or what the kid's shift costs him, not a hedged approximation. Seen in a published essay: "for something close to minimum wage" (found 2026-12-15).
+- Stock closing phrase where the spec wants a concrete kitchen-style observation of what the kid does that makes the room function. Seen in a published essay: "and the reason it works at all" (found 2026-12-15).
 ## Log
 
 - 28/08/2026 - added at Charlie's request. In copyright, so both samples are pastiche. Died 2018, which makes him ineligible for every film currently in the config.
