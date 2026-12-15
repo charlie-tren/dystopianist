@@ -5128,5 +5128,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-14"
+  },
+  {
+    "date": "2026-12-15",
+    "thinker": "confucius",
+    "name": "Confucius",
+    "dates": "551-479 BC",
+    "object": "escape rooms",
+    "verdict": "a small thing",
+    "score": 5.5,
+    "essay": "The Master said, 'I once heard of a company of friends who paid a fee to be locked in a room, and who came out pleased with one another. I did not laugh. I asked what they had done there.' They told me that each had searched, that one had read the clues, and that another had held the lamp. The Master said, 'Then it was a small thing, but not a bad thing.' The Master said, 'There are those who are locked in and think only of the door. There are those who think of the others in the room. There are those who think of the others, and also of whether the puzzle was fairly made.' The Master said, 'The first will leave quickly. The second will leave together. The third will leave having learned something.' The Master said, 'When a man is shut in with his companions and cannot find the way, we see his nature as we see the pine when the year turns cold. One grows sharp and blames. One falls silent and waits to be led. One says, \"I have been wrong, let another try.\" The last I would gladly travel with.' The Master said, 'I do not know that a locked room makes a man patient. I know that it shows whether he was patient before. To be shown and not to mend,-- this is a poor use of an afternoon. To be shown and to mend, a fair one.'",
+    "generated": "2026-12-15T13:19:53+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-15"
   }
 ]
