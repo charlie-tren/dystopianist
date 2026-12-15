@@ -5142,5 +5142,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-15"
+  },
+  {
+    "date": "2026-12-15",
+    "thinker": "nietzsche",
+    "name": "Friedrich Nietzsche",
+    "dates": "1844-1900",
+    "object": "emojis",
+    "verdict": "a retreat",
+    "score": 1.1,
+    "essay": "I distrust any language that can be read without being understood. The little yellow face arrives, and nobody asks what it means: it means what the sender hoped would cost him nothing. A man once had to find a word for his contempt, and in finding it he learned how much contempt he had. Now he presses a finger to a grinning mask - and the contempt, the tenderness, the lie, are all one gesture, indistinguishable, and therefore safe. They call this warmth. I call it a retreat. The old hieroglyph was carved by priests who feared the gods; this one is thumbed out by people who fear only a misunderstanding, and who have decided that the cure for being misunderstood is to say less. Tears of laughter: that is not a feeling, it is a receipt. The sender has laughed, or says he has, and the account is closed. Note the pleasure taken in the sameness. Ten thousand people send the same folded hands, and each believes the prayer is his own. Nothing is concealed here, and nothing is risked: no irony that could miss, no cruelty that could be quoted back. A language without the possibility of insult is a language without the possibility of love. The face does not smile at you: it smiles instead of you.",
+    "generated": "2026-12-15T15:28:22+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-15"
   }
 ]
