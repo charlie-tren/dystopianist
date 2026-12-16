@@ -5213,5 +5213,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-16"
+  },
+  {
+    "date": "2026-12-16",
+    "thinker": "confucius",
+    "name": "Confucius",
+    "dates": "551-479 BC",
+    "object": "reclining a seat on a plane",
+    "verdict": "heedlessness, not rest",
+    "score": 5.8,
+    "essay": "The Master said, 'He who tips back his seat has gained a little room for himself. He who tips it back without a glance behind him has taken that room from another.' The Master said, 'When men sit together in a boat, the wise consider the one behind before they lean; the virtuous lean only a little, and ask first; and the bold lean fully, and are surprised to be looked at.' The Master said, 'I have sat at a long meal where one guest drew his mat forward until the guest opposite could not lift his bowl. He did not mean harm. He did not think of it, and that was the harm.' The Master said, 'To rest is no fault. The tired traveller who lies back after a long night, and eases the seat slowly, and speaks a word to the man behind, has done nothing wrong. To rest in the middle of a meal, with the other man's food before him, is to be comfortable at small cost to oneself and large cost to a stranger.' The Master said, 'I do not always manage it myself. When I am weary I find my courtesy is the first thing I put down, and the last thing I look for.'",
+    "generated": "2026-12-16T23:27:27+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-16"
   }
 ]
