@@ -5171,5 +5171,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-15"
+  },
+  {
+    "date": "2026-12-16",
+    "thinker": "suntzu",
+    "name": "Sun Tzu",
+    "dates": "c. 544-496 BC",
+    "object": "the washing machine",
+    "verdict": "dress always ready",
+    "score": 7.4,
+    "essay": "Load the drum by kind. Place the dark cloth with the dark, the white with the white, the coarse with the coarse. If the colours are mixed, the whole wash is spoiled, and no second cycle will restore it. If the cloth is delicate, choose the short turning and the cool water. If it is heavy with mud, choose the long turning and the hot. Do not fill the drum to the lip. Cloth that cannot move cannot be cleaned. Empty every pocket before the door is shut. A coin left behind will rattle for an hour. A paper left behind will return as a thousand white scraps upon the black cloth. Search the sleeves of the children's garments first. If the water enters and does not leave, stop the machine and look to the filter. If the drum shakes across the floor, the load lies to one side; open it and divide it. If the machine sounds a long note and halts, do not strike it. Read the signal, then act. Use soap by measure. Too little leaves the stain in the weave. Too much leaves the soap in the weave. The measure is printed on the vessel; follow it. When the cycle ends, remove the cloth at once. Wet cloth left in the dark grows sour by evening. Hang it in the wind and the sun. A household that empties the drum at the right hour has no foul-smelling garments, and its dress is always ready.",
+    "generated": "2026-12-16T08:05:27+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-16"
   }
 ]

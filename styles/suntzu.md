@@ -98,6 +98,9 @@ exists - a guess about a failure is worth much less than a quotation of it.
 - The analogy is glossed with an explanatory 'the body does the same' rather than used as a direct instruction drawn from the craft or nature. Seen in a published essay: "Water finds its level; the body does the same." (found 2026-12-07).
 - This is a decorative explanatory simile giving a reason for 'Do not let the supply run unwatched'; the voice would prescribe without the justifying image. Seen in a published essay: "A spring that is drained without thought is soon dry." (found 2026-12-07).
 - The consequence is appended as a justification, which is argument; the voice would end on the order itself, e.g. 'Leave the chamber warm for the one who follows.' Seen in a published essay: "and the household will keep good order." (found 2026-12-07).
+- This is a self-evident epigram built for effect, a strategist's wink, where the voice would give the plain order, e.g. 'Leave room in the drum for the cloth to turn.' Seen in a published essay: "Cloth that cannot move cannot be cleaned." (found 2026-12-16).
+- The clause appends a consequence as justification for the prescription, where the voice would give only the verdict, e.g. 'If the colours are mixed, stop and sort the wash before the cycle.' Seen in a published essay: "and no second cycle will restore it" (found 2026-12-16).
+- This narrates the consequence of a lapse instead of prescribing, where the voice would order directly, e.g. 'Search each pocket for paper; a paper left in the drum ruins the load.' Seen in a published essay: "A paper left behind will return as a thousand white scraps upon the black cloth." (found 2026-12-16).
 ## Log
 
 - 11/09/2026 - added at Charlie's request alongside Confucius. Two real samples off
