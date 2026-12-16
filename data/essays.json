@@ -5185,5 +5185,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-16"
+  },
+  {
+    "date": "2026-12-16",
+    "thinker": "didion",
+    "name": "Joan Didion",
+    "dates": "1934-2021",
+    "object": "self-checkout machines",
+    "verdict": "waiting, unrecognized",
+    "score": 2.1,
+    "essay": "The woman ahead of me at the Stop & Shop had a basket of eleven items and a daughter of about six, and she scanned the first item and the machine said that there was an unexpected item in the bagging area. There was no item in the bagging area. There was the daughter's hand, resting on the edge of the platform. The woman lifted the hand. The machine said it again. A boy in a green vest came over from the end of the row, where he had been standing with his arms folded, and typed a number into the screen without looking at either of them, and the woman said thank you, and he said no problem, and went back. I had come in for lemons. It was ten past four on a Tuesday in March. The lights in the store were the same lights they had been in October. Six of the eight stations were lit, and at each of them someone was holding a piece of fruit to a glass window, turning it, waiting to be recognized. Above us a sign said Please Take Your Receipt. The woman took hers. She folded it once and then once again and put it in the pocket of her coat, where, I would guess, there were others.",
+    "generated": "2026-12-16T09:30:07+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-16"
   }
 ]

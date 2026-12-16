@@ -46,6 +46,8 @@ Source: pastiche written for this repo (still in copyright)
 - The personification is a lyrical flourish that breaks the flat, literal reporting; Didion would have written something plainer, such as 'until the mirror had fogged over completely.' Seen in a published essay: "until the mirror gave up its face" (found 2026-11-15).
 - The simile is a witty, self-aware flourish. Didion would report the bookcase flatly, with the brand or the spines' condition, and let the staged emptiness register without a clever comparison. Seen in a published essay: "a bookcase of books that had been bought by the yard" (found 2026-11-21).
 - The closing line lands as a tidy reversal with a punchline's shape. Didion would more likely end on a plain, unremarked detail and leave the irony for the reader to find. Seen in a published essay: "where it turned out that no one wanted the key back." (found 2026-11-21).
+- Attributes an inner state of longing to the shoppers and makes the point outright; Didion would report only the action (holding the fruit to the glass, turning it) and leave the sense of being unseen to the reader. Seen in a published essay: "turning it, waiting to be recognized" (found 2026-12-16).
+- The narrator's hedged inference spells out what the reader should imagine about the hidden receipts; Didion would leave the pocket as a plain detail without interpreting it. Seen in a published essay: "where, I would guess, there were others" (found 2026-12-16).
 ## Log
 
 - 25/08/2026 - migrated from config/thinkers.yaml; Avoid list seeded from the first batch.
