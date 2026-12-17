@@ -5227,5 +5227,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-16"
+  },
+  {
+    "date": "2026-12-17",
+    "thinker": "wilde",
+    "name": "Oscar Wilde",
+    "dates": "1854-1900",
+    "object": "anaesthesia",
+    "verdict": "magnificent triumph",
+    "score": 8.6,
+    "essay": "Physical pain has always suffered from a desperate lack of style. It forces a man into the most grotesque postures. Nothing is quite so vulgar as screaming in an operating theatre. Courage was once demanded of the patient. That was terribly unfair to cultivated people. Heroism is merely the excuse we make for bad medicine. Today, a subtle draught solves the problem of fortitude. One simply closes one's eyes and leaves the brutal details to strangers. It is the only instance where unconsciousness is considered good manners. To sleep through one's own crisis is a magnificent triumph of convenience over drama. Moralists will complain that pain builds character. Character, however, is precisely what one seeks to avoid when facing a knife. A person of true culture prefers comfort to spiritual elevation. Besides, the surgeon is permitted to work without listening to one's opinions. This is a profound relief to both parties. Conversation during surgery was always a dreadful mistake. It ruined the silence and encouraged bad acting. Artificial slumber allows us to be helpless without appearing lazy. Oblivious peace is the only real luxury left to the delicate.",
+    "generated": "2026-12-17T18:02:37+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-17"
   }
 ]
