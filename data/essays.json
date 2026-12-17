@@ -5241,5 +5241,19 @@
     "provider": "gemini",
     "scored_by": "claude/100",
     "reread": "2026-12-17"
+  },
+  {
+    "date": "2026-12-17",
+    "thinker": "tolstoy",
+    "name": "Leo Tolstoy",
+    "dates": "1828-1910",
+    "object": "Titanic (1997)",
+    "verdict": "counterfeit, not art",
+    "score": 0.5,
+    "essay": "The spectacle of a colossal ship sinking in the ocean is presented to audiences in theatres not to excite genuine compassion for human suffering, but to provide idle people with a violent thrill. To produce this impression, vast sums of money were expended, money obtained entirely from the physical labour of peasants and factory workers who cultivate the grain and forge the iron. The creators of this spectacle pretend to show the falsity of class distinctions by portraying an impossible affection between a poor youth and a wealthy woman. Yet this affection is a lie, invented solely to make the spectator feel a pleasing emotional excitement while leaving his conscience undisturbed. The real suffering of the men forced to shovel coal in the dark belly of the ship is used merely as decorative background for a foolish romance. When the ship sinks, the audience does not leave the theatre determined to love their neighbours or to cease living by the labour of others. They leave only having paid for the pleasure of watching simulated death and destruction. A work which uses human tragedy and the wasted labour of thousands to entertain the wealthy is not art, but a counterfeit designed to profit its makers and keep men from seeing the truth of their own life.",
+    "generated": "2026-12-17T21:18:21+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-17"
   }
 ]

@@ -82,6 +82,10 @@ Source: What Is Art? (1897, Maude translation), Project Gutenberg #64908
 - A decorative, descriptive image; Tolstoy would name the object plainly as a machine and let the argument carry the contempt. Seen in a published essay: "a box of iron and glass" (found 2026-12-14).
 - An abstract, sermonising phrase; Tolstoy would state the concrete fact that he does not see he lives by the labour of others. Seen in a published essay: "he has only deepened his own moral blindness" (found 2026-12-14).
 - A softening, emotive image; Tolstoy would state flatly that the buyer never sees the man who grew and carried the food. Seen in a published essay: "without looking into the eyes of another human being" (found 2026-12-14).
+- 'Decorative' is the ornamental, aesthetic framing Tolstoy would not use; he would say plainly that the stokers' suffering is used to sell a romance, and state the charge without the picture-frame word. Seen in a published essay: "is used merely as decorative background for a foolish romance" (found 2026-12-17).
+- The personified, descriptive image dresses up the setting; Tolstoy would name the place plainly as the stokehold or the coal bunker where the men shovel coal. Seen in a published essay: "the dark belly of the ship" (found 2026-12-17).
+- The abstract 'truth of their own life' is the same sermonising vagueness as the already-listed 'moral corruption'; Tolstoy would state concretely that they do not see they live by the labour of others. Seen in a published essay: "keep men from seeing the truth of their own life" (found 2026-12-17).
+- The labourers are left as an anonymous 'thousands' at the point of the accusation; Tolstoy would name them again as the peasants who grow the grain and the workers who forge the iron and shovel the coal. Seen in a published essay: "the wasted labour of thousands" (found 2026-12-17).
 ## Log
 
 - 28/08/2026 - added at Charlie's request from a list of sixteen. Real prose, two passages from What Is Art? via `tools/gutenberg_shots.py`. Italic markup stripped from the quoted text.
