@@ -5283,5 +5283,19 @@
     "provider": "gemini",
     "scored_by": "claude/100",
     "reread": "2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "thinker": "dickens",
+    "name": "Charles Dickens",
+    "dates": "1812-1870",
+    "object": "anaesthesia",
+    "verdict": "a mighty mercy",
+    "score": 9.1,
+    "essay": "I have lately been to look at the old operating theatre of a certain hospital, and I came away from it with my hat pulled down upon my brows and a very bad opinion of the human race for having put up with what that room contained. There is the table, a plain, stout, scrubbed thing, much like a butcher's block that has been to church and learned manners. There is the sawdust box beneath it. There are the benches, rising tier above tier, where gentlemen in their best coats sat to see a fellow-creature cut; and there, I was told, was the very clock by which the surgeon was praised for his speed. Speed! Think of it. The merit of the man was measured in minutes, because the agony of the patient could be measured in nothing else. What a mercy, what a mighty mercy, what a blessing falling upon the sufferer like a feather bed dropped from the clouds, that a sweet, thick, dreamless sleep should now be had for the asking! Where the strap, the bite of leather, and the four stout porters sat upon the wretched man like a pyramid upon a mummy, there is now a quiet breathing and a clean white sheet. I would have the clock taken down, and the sawdust left to the mice.",
+    "generated": "2026-12-18T21:12:29+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-18"
   }
 ]
