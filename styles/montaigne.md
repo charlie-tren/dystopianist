@@ -55,6 +55,8 @@ Source: Essays, trans. Charles Cotton, Project Gutenberg #3600
 - The neat, balanced closing image ('clean and undecided') gives the piece a polished final cadence; Montaigne would trail off in qualification rather than close on a crafted antithesis. Seen in a published essay: "I cannot settle it, and the drum goes on turning while I stand there, clean and undecided." (found 2026-11-11).
 - The film's thesis is stated as flat fact; Montaigne would hedge the attribution in the first person (e.g. 'it seems to tell me that the world is a counterfeit') and leave the reading open. Seen in a published essay: "it tells me the world is a counterfeit" (found 2026-12-06).
 - The claim is stated as a settled general truth, though the 'in my experience' anchor is there. Montaigne would hedge it further in the first person (e.g. 'it seems to me that talk is...') and leave it open. Seen in a published essay: "Talk, in my experience, is the fittest exercise of the mind;" (found 2026-12-06).
+- This is a polished, symmetrical epigram that closes its own argument. Montaigne would let the comparison trail into qualification or a concrete example rather than finish on a crafted reversal. Seen in a published essay: "this thing seems to me to be the second dressed as the first" (found 2026-12-18).
+- The line announces its own openness, which reads as a writer performing irresolution. Montaigne would simply leave the doubt standing, without a sentence that comments on his own unfinishedness. Seen in a published essay: "and I put the question down unfinished." (found 2026-12-18).
 ## Log
 
 - 25/08/2026 - added. Two real passages from the Cotton translation.

@@ -5255,5 +5255,19 @@
     "provider": "gemini",
     "scored_by": "claude/100",
     "reread": "2026-12-17"
+  },
+  {
+    "date": "2026-12-18",
+    "thinker": "montaigne",
+    "name": "Michel de Montaigne",
+    "dates": "1533-1592",
+    "object": "LinkedIn",
+    "verdict": "petition, not portrait",
+    "score": 3.8,
+    "essay": "I have never been able to praise myself without blushing, and yet I find that I am invited, several times in a month, to congratulate a stranger upon his promotion to a place I could not describe, and to answer in the same coin when my turn comes; I do not know which of the two I should be more ashamed of, the lie of the cheer or the cowardice of the silence. I looked once, idly, at my own page, and saw there a man I scarcely knew, very diligent, very useful, endowed with skills I suspect I had never practised except in the writing of them down; and I wondered whether he was my portrait or my petition. For a portrait, I think, is made to be like, and a petition to be granted, and this thing seems to me to be the second dressed as the first. Still I would not be too severe. I have noticed in myself, when I am out of favour with fortune, how gladly I would be found by some honest patron, and how little I would care that the road to him ran through a little vanity; and perhaps these people who announce their triumphs with such solemn gladness are only doing what I do in my study, speaking of themselves because no one else will, and calling it business. Whether that excuses it, I cannot tell, and I put the question down unfinished.",
+    "generated": "2026-12-18T00:34:01+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-18"
   }
 ]
