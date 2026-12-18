@@ -98,6 +98,10 @@ Source: "Pleasure Spots" (1946), Fifty Orwell Essays, Project Gutenberg Australi
 - The balanced triad of adjectives is rhetorical polish. Orwell would give one plain, concrete fact about the studio's money, such as the tickets, the merchandise, or the sequels. Seen in a published essay: "an enterprise just as vast, slick, and calculated as his" (found 2026-11-11).
 - 'Something' is a vague abstraction that saves the writer from naming the gain; Orwell would say what is gained (the warmth, the sheer comfort of it) and let the reader feel it. Seen in a published essay: "knows that something has been gained which no argument will take away" (found 2026-11-26).
 - 'A modern man' generalises the figure when Orwell would name a particular person, such as the clerk or the father with a telephone in the hall, and the closing 'the real attraction' is a signpost that announces the point rather than making it. Seen in a published essay: "It is the only place where a modern man is certain nobody will ring him, and I suspect that is the real attraction." (found 2026-11-26).
+- "Apparatus" is a Latinate abstraction; Orwell would say plainly what the rich have, such as their money, their titles and their lawyers. Seen in a published essay: "the whole apparatus of class and money" (found 2026-12-18).
+- This is an abstract flourish that asserts the effect instead of showing it; Orwell would stay with a concrete detail of the water or the stokers. Seen in a published essay: "the disaster has the weight of real life" (found 2026-12-18).
+- The generalising "we" and "a very old human habit" reach for a universal truth where Orwell would name a particular crowd or a particular kind of cinema-goer. Seen in a published essay: "we like to watch heavy things fall apart" (found 2026-12-18).
+- "A person" is a generic abstraction; Orwell would name the man in the warm seat, or use "you" in a plain, concrete way. Seen in a published essay: "It allows a person to enjoy three hours of magnificent destruction" (found 2026-12-18).
 ## Log
 
 - 25/08/2026 - migrated from config/thinkers.yaml; Avoid list seeded from the first batch.

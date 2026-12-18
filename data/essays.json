@@ -5269,5 +5269,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-18"
+  },
+  {
+    "date": "2026-12-18",
+    "thinker": "orwell",
+    "name": "George Orwell",
+    "dates": "1903-1950",
+    "object": "Titanic (1997)",
+    "verdict": "comfortable fantasy",
+    "score": 2.8,
+    "essay": "When a director spends millions of pounds to build a replica of a liner merely to break it in half, he relies on a very old human habit: we like to watch heavy things fall apart. The film works best when it stays close to the iron and the cold water. You see the cold black sea rising through the floorboards, the rivets popping under the pressure, and the stokers throwing coal into furnaces that will soon be flooded. In these moments the disaster has the weight of real life. What makes the film strange is the message it tries to attach to the wreckage. We are asked to believe that a penniless boy with a sketchbook can defeat the whole apparatus of class and money simply by being handsome and free-spirited. The rich men are all cowards or bullies in stiff collars, while the poor below decks dance the jig and drink beer out of thick mugs. It is a very comfortable fantasy for an audience sitting in a warm picture house. It allows a person to enjoy three hours of magnificent destruction while feeling that his heart is on the side of the poor. Yet the film itself is as grand and expensive as the ship it sinks, built by the same sort of money it pretends to despise.",
+    "generated": "2026-12-18T18:01:57+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-18"
   }
 ]
