@@ -5311,5 +5311,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-19"
+  },
+  {
+    "date": "2026-12-19",
+    "thinker": "thompson",
+    "name": "Hunter S Thompson",
+    "dates": "1937-2005",
+    "object": "the washing machine",
+    "verdict": "a sock syndicate",
+    "score": 1.4,
+    "essay": "The thing in my kitchen began to shudder at three in the morning, walking itself across the linoleum like a drunk looking for the door, and I knew right then that Whirlpool, or Maytag, or whatever Michigan cartel holds the deed to my Tuesday, had wired a grudge into its bearings. I had loaded it with two shirts, a pair of jeans stiff with road salt, and a bath towel that had seen things in Reno, and I had trusted it, which was the first mistake. The second was staying home to watch. There is a moment in the spin cycle, somewhere past the shriek and before the thud, when the whole apparatus leans toward you with the patience of a landlord and you understand that every sock you ever lost went somewhere, that somebody is keeping them, that the drain is not a drain but a collection plate for a sock syndicate operating out of the basement of the Sears Tower. Nobody has ever found one. Nobody has been allowed to. I opened the door. Water went everywhere. The towel was clean, which is the part I cannot forgive.",
+    "generated": "2026-12-19T18:01:10+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-19"
   }
 ]
