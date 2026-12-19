@@ -5297,5 +5297,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-18"
+  },
+  {
+    "date": "2026-12-19",
+    "thinker": "thoreau",
+    "name": "Henry David Thoreau",
+    "dates": "1817-1862",
+    "object": "self-checkout machines",
+    "verdict": "paid in suspicion",
+    "score": 2.5,
+    "essay": "Last Saturday I stood eleven minutes at the grocery in front of a machine that asked me to place the item in the bagging area, and I had placed it; the item and I were both in the bagging area, and still it would not believe us. A girl in a green apron came over, touched a screen with a key on a cord, and released me. She is paid, I suppose, about thirteen dollars the hour, which is twenty-two cents a minute, so that my eleven minutes of being doubted cost the store two dollars and forty-two cents of her attention, besides my own, which I do not charge, being no one's employee. The loaf cost three dollars and ten cents. I had thus paid nearly as much in suspicion as in bread. I do not say the machine is wholly bad. It has a small clean voice, and when it works it is quick as a kingfisher, and I confess I took a child's pleasure in the beep. But observe the bargain: the store dismisses four clerks, and keeps one to watch forty customers do the clerks' work for nothing. That is some three hundred hours of unpaid labour in a week, stacked up in the aisles, and the price of the bread has not fallen a cent. I have known a man to hoe a row for wages; never before to hoe it for the privilege, and thank the hoe.",
+    "generated": "2026-12-19T00:29:03+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-19"
   }
 ]
