@@ -5339,5 +5339,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-19"
+  },
+  {
+    "date": "2026-12-19",
+    "thinker": "didion",
+    "name": "Joan Didion",
+    "dates": "1934-2021",
+    "object": "emojis",
+    "verdict": "a committee's tear",
+    "score": 2.7,
+    "essay": "My daughter's phone lit up on the counter at 6:40, a Tuesday, and on it was a small yellow face with its mouth turned down and one tear on the left cheek. Nothing else. It came from a woman she had known eleven years. I watched her read it. She typed back a face with its hands pressed together, and then, after a moment, a heart, the red one, not the blue. I asked what had happened. Nothing had happened, she said. That was what it meant. There are, I am told, some thirty-eight hundred of them now, and they are reviewed by a committee that meets in Mountain View and in other places, and the committee considers proposals. A dumpling was proposed. A woman in a headscarf was proposed. The proposals are filed with a rationale, and the rationale is attached, and in due course a decision is made by a person, in a meeting, on an ordinary afternoon. The face with the tear is not the same face on every phone. On one it is wet, on another merely tired. My daughter's friend would not have known which one arrived. She sent it at 6:40 and went on with her evening, and the kettle, I suppose, came to a boil.",
+    "generated": "2026-12-19T23:52:18+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-19"
   }
 ]

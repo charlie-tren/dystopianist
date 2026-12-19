@@ -48,6 +48,10 @@ Source: pastiche written for this repo (still in copyright)
 - The closing line lands as a tidy reversal with a punchline's shape. Didion would more likely end on a plain, unremarked detail and leave the irony for the reader to find. Seen in a published essay: "where it turned out that no one wanted the key back." (found 2026-11-21).
 - Attributes an inner state of longing to the shoppers and makes the point outright; Didion would report only the action (holding the fruit to the glass, turning it) and leave the sense of being unseen to the reader. Seen in a published essay: "turning it, waiting to be recognized" (found 2026-12-16).
 - The narrator's hedged inference spells out what the reader should imagine about the hidden receipts; Didion would leave the pocket as a plain detail without interpreting it. Seen in a published essay: "where, I would guess, there were others" (found 2026-12-16).
+- The word 'ordinary' glosses the banality for the reader. Didion would leave the afternoon bare and let the flatness of the decision carry the irony. Seen in a published essay: "on an ordinary afternoon" (found 2026-12-19).
+- 'Merely' is a wry editorial qualifier that tells the reader how to take the contrast. Didion would report the two faces without grading them. Seen in a published essay: "On one it is wet, on another merely tired." (found 2026-12-19).
+- The sentence states the point of the ambiguity outright. Didion would leave the reader to see that the recipient could not know, without the narrator spelling out the implication. Seen in a published essay: "My daughter's friend would not have known which one arrived." (found 2026-12-19).
+- The 'I suppose' hedge has the narrator guessing at an offstage detail and closes on a neat ironic beat. Didion would end on the plain kettle, with no inference attached. Seen in a published essay: "and the kettle, I suppose, came to a boil." (found 2026-12-19).
 ## Log
 
 - 25/08/2026 - migrated from config/thinkers.yaml; Avoid list seeded from the first batch.
