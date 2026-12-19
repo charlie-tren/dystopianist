@@ -101,6 +101,10 @@ exists - a guess about a failure is worth much less than a quotation of it.
 - This is a self-evident epigram built for effect, a strategist's wink, where the voice would give the plain order, e.g. 'Leave room in the drum for the cloth to turn.' Seen in a published essay: "Cloth that cannot move cannot be cleaned." (found 2026-12-16).
 - The clause appends a consequence as justification for the prescription, where the voice would give only the verdict, e.g. 'If the colours are mixed, stop and sort the wash before the cycle.' Seen in a published essay: "and no second cycle will restore it" (found 2026-12-16).
 - This narrates the consequence of a lapse instead of prescribing, where the voice would order directly, e.g. 'Search each pocket for paper; a paper left in the drum ruins the load.' Seen in a published essay: "A paper left behind will return as a thousand white scraps upon the black cloth." (found 2026-12-16).
+- The 'for' clause justifies the verdict with a reason and closes on a self-satisfied turn; the voice would state only 'If he sells his own face, give him nothing.' Seen in a published essay: "If he sells his own face, give him nothing, for there is nothing in it to buy." (found 2026-12-19).
+- The clause after the semicolon explains what the crowd will do instead of issuing the instruction; the voice would prescribe directly, e.g. 'Against a silent crowd on a road, take no stock of it.' Seen in a published essay: "If his followers are many and silent, they are a crowd on a road; they will not follow him off it." (found 2026-12-19).
+- A witty closing image built for effect; the voice would end on the plain order, e.g. 'Use him as the farmer uses the wind: set the sail, take the day.' Seen in a published essay: "and do not build your house upon it." (found 2026-12-19).
+- A descriptive classification with no instruction; the voice would name the kinds and direct the commander's handling of each. Seen in a published essay: "Those who live by the following of strangers are of three kinds." (found 2026-12-19).
 ## Log
 
 - 11/09/2026 - added at Charlie's request alongside Confucius. Two real samples off

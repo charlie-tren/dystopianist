@@ -5325,5 +5325,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-19"
+  },
+  {
+    "date": "2026-12-19",
+    "thinker": "suntzu",
+    "name": "Sun Tzu",
+    "dates": "c. 544-496 BC",
+    "object": "influencers",
+    "verdict": "coin without weight",
+    "score": 2.1,
+    "essay": "Those who live by the following of strangers are of three kinds. Name the kind before you act. If he sells what he has used, hear him. If he sells what he has never touched, pass him. If he sells his own face, give him nothing, for there is nothing in it to buy. If his followers are many and silent, they are a crowd on a road; they will not follow him off it. If his followers are few and quarrel in his hall, they are a household; they will follow him anywhere. Measure the household, not the crowd. If he praises everything, his praise is a coin without weight. If he praises one thing in a season, weigh it. If he weeps before the many, wait three days and look again. If he is still weeping, he is sincere or he is paid; the commander treats both alike and asks only what is for sale. Do not send gifts to him in the hope of kindness. Send them only where a return is written down. Do not take his hour as your own. He rises when the many are idle and sleeps when they are busy; keep to your own watches. If you must use him, use him as the farmer uses the wind: set the sail, take the day, and do not build your house upon it.",
+    "generated": "2026-12-19T20:18:31+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-19"
   }
 ]
