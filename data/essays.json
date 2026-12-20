@@ -5353,5 +5353,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-19"
+  },
+  {
+    "date": "2026-12-20",
+    "thinker": "wallace",
+    "name": "David Foster Wallace",
+    "dates": "1962-2008",
+    "object": "audiobooks",
+    "verdict": "the actual loss",
+    "score": 3.5,
+    "essay": "I have been told, by a person I respect, that listening to a novel while washing dishes counts as reading, and I have spent eleven days trying to decide whether I believe her. Here is the evidence. Last Tuesday I finished a 14-hour, 22-minute book, narrated by a man with the kind of baritone you associate with a bank that is also somehow your friend, and I can report that I remember the plot, the dead sister, and the exact way he pronounced 'Worcester,' which was wrong. What I cannot report is a single sentence. Not one. The sentences went by at 1.25x, a speed I chose, a choice that should have embarrassed me more than it did, and what stayed was the gist, the way a smell stays after you have forgotten the kitchen. The narrator, meanwhile, did all the interpreting. Every ironic beat was already placed for me, like a mint on a hotel pillow. I did not get to be wrong about the book. That was the actual loss, I think, though I also liked it, and I liked it more than I like most of my own attention, which is a thing I should probably look at, and have, briefly, while scrubbing a pan, with the baritone still going.",
+    "generated": "2026-12-20T18:01:22+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-20"
   }
 ]
