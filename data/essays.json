@@ -5367,5 +5367,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-20"
+  },
+  {
+    "date": "2026-12-20",
+    "thinker": "franklin",
+    "name": "Benjamin Franklin",
+    "dates": "1706-1790",
+    "object": "Wikipedia",
+    "verdict": "a considerable saving",
+    "score": 5.8,
+    "essay": "I put a question to it this morning, concerning the manner in which the Dutch drain'd their fens, and had my answer in less time than I once spent finding the key to my own press. This is a considerable saving, and I set it down first because the rest of my account will be less agreeable. The work is compos'd by anybody who pleases, and mended by anybody who pleases after him. I have known a committee unable to agree upon the wording of a petition; here whole multitudes of strangers, who never shook hands nor shared a bottle, agree upon the Dutch, the fens, and the Battle of Trenton, and are for the most part right. I confess I would not have wagered sixpence on it. A town meeting has seldom been so well behav'd. Yet I observe the cost. A reader who finds every page so ready will cease to ask who wrote it, and a fact without a name behind it is a note of hand without a signature; it passes while credit lasts. Nor does the work teach the labour of finding out, which was ever the better part of the learning. I would use it as I use an almanac: to start an inquiry, never to end one. Those who make it the end will be learned in the morning and ignorant by supper.",
+    "generated": "2026-12-20T20:35:50+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-20"
   }
 ]
