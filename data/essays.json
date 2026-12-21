@@ -5395,5 +5395,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-21"
+  },
+  {
+    "date": "2026-12-21",
+    "thinker": "thompson",
+    "name": "Hunter S Thompson",
+    "dates": "1937-2005",
+    "object": "self-checkout machines",
+    "verdict": "corporate spite",
+    "score": 0.8,
+    "essay": "The thing screamed UNEXPECTED ITEM IN THE BAGGING AREA at me at eleven on a Tuesday night, in a supermarket lit like a morgue for the criminally bored, and I knew right then that the Kroger Corporation had decided I was a thief. Me. A paying customer with one bag of limes, a carton of Camels and a bottle of Wild Turkey, standing there like a suspect while a teenager in a lanyard drifted over with the lazy menace of a bailiff and swiped his little card across the screen to absolve me. I had not touched the bag. I had not breathed on the bag. The bag had simply decided, on its own, out of some bottomless corporate spite, that the limes were lying. That is the whole racket. They fired the cashier, a human being with a name and a bad back and a gift for ignoring me, and handed her job to a scale with a grudge. Then they had the nerve to call it convenience. I do the work, I take the blame, and the stockholders take the savings, and somewhere in Ohio a man in a golf shirt is calling this innovation. I paid cash. I took the limes. I kicked the thing on the way out.",
+    "generated": "2026-12-21T18:01:14+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-21"
   }
 ]

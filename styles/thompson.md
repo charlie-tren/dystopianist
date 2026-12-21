@@ -66,6 +66,8 @@ Source: pastiche written for this repo (still in copyright)
 - The mockery of the enemy is gentle and wry, sliding into sympathy for an overworked kid; a Thompson reader expects the villain named outright and savaged, not wearily pitied. Seen in a published essay: "A kid named Kevin, probably, on his third double shift, staring at a green line and thinking about lunch." (found 2026-11-24).
 - This is a tidy, balanced parallel that resolves into a neat aphorism. A Thompson reader would expect the paranoid clauses to keep piling up and spill past the point of control rather than close on a polished figure. Seen in a published essay: "Nobody has ever found one. Nobody has been allowed to." (found 2026-12-19).
 - The closer is a composed, dry, literary sting. A Thompson reader would expect the outrage to break into a wilder, louder rant against the machine at this point, not a measured, quotable line. Seen in a published essay: "The towel was clean, which is the part I cannot forgive." (found 2026-12-19).
+- This is a tidy, balanced three-part parallel that resolves neatly, where a Thompson reader expects the clauses to pile up and spill past control toward the enemy. Seen in a published essay: "I do the work, I take the blame, and the stockholders take the savings" (found 2026-12-21).
+- The cashier is described with sympathy and the sentence is composed and polished, where the voice calls for agitated, full-volume mockery of the corporate enemy. Seen in a published essay: "They fired the cashier, a human being with a name and a bad back and a gift for ignoring me, and handed her job to a scale with a grudge." (found 2026-12-21).
 ## Log
 
 - 25/08/2026 - migrated from config/thinkers.yaml; Avoid list seeded from the first batch.
