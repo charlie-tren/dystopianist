@@ -77,7 +77,7 @@ def main() -> int:
         check("claude answers first", by == "claude" and raw == '{"essay": "x"}')
         path, kw = fake.calls[0]
         check("essays are written on sonnet with the server-side fallback",
-              path == "beta" and kw["model"] == "claude-sonnet-5-5"
+              path == "beta" and kw["model"] == "claude-sonnet-5-6"
               and kw["fallbacks"] == "default")
         check("no temperature is sent", "temperature" not in kw)
 
