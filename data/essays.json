@@ -5409,5 +5409,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-21"
+  },
+  {
+    "date": "2026-12-21",
+    "thinker": "dickinson",
+    "name": "Emily Dickinson",
+    "dates": "1830-1886",
+    "object": "alarm clocks",
+    "verdict": "not our manners",
+    "score": 2.8,
+    "essay": "Last night I told it six. I told it softly, with my thumb, and it took the number and asked nothing. Vinnie would have asked why. I meant the promise when I gave it. At night I am very tall, and shall rise, and answer everyone, and see the East before the baker does. I put on Resolve over my nightgown. By six it does not fit. Then the thing cries. It has not our manners. A rooster may be doubted, for he has his own affairs, but this one has no affair but me. My hand goes out before I do — it finds the place in the dark better than it finds my mouth. Nine minutes, it offers. I take them like a pauper. I take them again. They are not Sleep, sir — only her crumbs. What shames me is its faith. It believes the girl of last evening, and will not hear a word from this one, who is warm, and has excellent reasons. Which of us ought it to obey? Once I dismissed it altogether, and woke at three, and lay listening for nothing, lest nothing should be late. Tonight I shall tell it five.",
+    "generated": "2026-12-21T23:38:07+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-21"
   }
 ]
