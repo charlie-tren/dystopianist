@@ -5381,5 +5381,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-20"
+  },
+  {
+    "date": "2026-12-21",
+    "thinker": "proust",
+    "name": "Marcel Proust",
+    "dates": "1871-1922",
+    "object": "alarm clocks",
+    "verdict": "exact but unforgivable",
+    "score": 3.0,
+    "essay": "What the alarm clock destroys is not the sleep, which at the worst moment is already half spent, but the person who was sleeping, that unnamed lodger who has been keeping house in me since midnight and who, when the bell begins, is not so much dismissed as shouted out of a window, like a tenant whose rooms are wanted for a more respectable guest. I have noticed that the first second is not one of waking at all; the sound enters the dream and is lent a costume, becomes a tram, a distant school, a dinner-service dropped on the stones of a courtyard, exactly as a stage manager, finding the principal actor has not appeared, sends a servant on in his coat to gain a few minutes before the audience suspects; and for those few minutes the bell is believed in, is even admired for its ingenuity, until the hand, which has understood before I have, travels out across the cold of the table and silences a mechanism whose only fault was to have been exact. Then the room reassembles itself, unwillingly, piece by piece, the wardrobe first, the window last, with that look of furniture caught in the act of having done without me, and I lie there owing the day an apology I have not yet decided to make.",
+    "generated": "2026-12-21T00:23:25+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-21"
   }
 ]
