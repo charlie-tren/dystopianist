@@ -5423,5 +5423,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-21"
+  },
+  {
+    "date": "2026-12-22",
+    "thinker": "woolf",
+    "name": "Virginia Woolf",
+    "dates": "1882-1941",
+    "object": "the hot shower",
+    "verdict": "those minutes",
+    "score": 7.4,
+    "essay": "The soap has skated off again, and as we stoop for it, with the water drumming between our shoulders, let us admit that we have seldom been so eloquent. A moment ago we stood shivering on the mat, a person who owed a letter and had been worsted by a neighbour over the matter of a fence. Now the neck reddens, the glass clouds, and here is the neighbour again, much smaller, holding his hat, while we say to the tiles exactly what should have been said on Saturday. How reasonable we are! We pause for his reply, we allow him a feeble one, we turn so that the heat may reach the other shoulder, and demolish it. Is this mere vanity? Vanity has something to do with it, no doubt, for no looking-glass survives the steam to contradict us; but one notices that after the third or fourth victory the quarrel begins to bore us, the fence drifts off, and we are thinking of a green bathing dress, of the smell of a wet dog, of nothing whatever, with the mouth a little open. I would give much for those minutes. One hand, however, has already found the tap, and the first cold drop falls from the rose on to the nape.",
+    "generated": "2026-12-22T02:42:20+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-22"
   }
 ]
