@@ -102,6 +102,9 @@ Source: "Pleasure Spots" (1946), Fifty Orwell Essays, Project Gutenberg Australi
 - This is an abstract flourish that asserts the effect instead of showing it; Orwell would stay with a concrete detail of the water or the stokers. Seen in a published essay: "the disaster has the weight of real life" (found 2026-12-18).
 - The generalising "we" and "a very old human habit" reach for a universal truth where Orwell would name a particular crowd or a particular kind of cinema-goer. Seen in a published essay: "we like to watch heavy things fall apart" (found 2026-12-18).
 - "A person" is a generic abstraction; Orwell would name the man in the warm seat, or use "you" in a plain, concrete way. Seen in a published essay: "It allows a person to enjoy three hours of magnificent destruction" (found 2026-12-18).
+- 'Something useful' is a vague abstraction that saves the writer from naming the gain; Orwell would say what the clerk actually got, such as a number found and a latch opened. Seen in a published essay: "yet he leaves the building feeling that he has done something useful" (found 2026-12-22).
+- 'Managed' and 'daily labour' are abstract, bureaucratic terms; Orwell would show the dullness in a concrete domestic or workplace detail, such as the desk, the ledger or the clock. Seen in a published essay: "though it shows how dull and managed our daily labour has become" (found 2026-12-22).
+- The personified 'world' is a writerly flourish that asserts the point; Orwell would stay with a plain image, such as the clerk's unused hands or an empty afternoon. Seen in a published essay: "the world outside the door has left him very little to do" (found 2026-12-22).
 ## Log
 
 - 25/08/2026 - migrated from config/thinkers.yaml; Avoid list seeded from the first batch.
