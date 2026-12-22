@@ -63,6 +63,9 @@ Source: The Uncommercial Traveller (1860-69), Project Gutenberg #914
 - Article error: 'a omnibus' should be 'an omnibus'. A Dickens narrator writing in the period would not make this slip, and it jars against the otherwise period-correct prose. Seen in a published essay: "the length of a omnibus" (found 2026-10-27).
 - The simile is a stock idiom rather than a disproportionate, absurd comparison; a Dickens narrator would pin the sleeper to a concrete, grotesque image, as he does with the tray's 'drunkard seeking a friend'. Seen in a published essay: "Not the reclining gentleman; he is asleep, and innocent as a dumpling." (found 2026-12-08).
 - The simile is a conventional image of comfort rather than a disproportionate, grotesque comparison; a Dickens narrator would more likely pin the sleep to a concrete, absurd object, as he does with the 'butcher's block' that has 'been to church and learned manners'. Seen in a published essay: "a blessing falling upon the sufferer like a feather bed dropped from the clouds" (found 2026-12-18).
+- A flat, modern aphoristic tag; a Dickens narrator would press on with a concrete, absurd image or a piled-up indignant clause instead of a summary line. Seen in a published essay: "Yet it means what it says." (found 2026-12-22).
+- When the narrator's blood is up, the voice should build through rhetorical repetition and heat, not close on a bare adverb. Seen in a published essay: "and I felt it, hotly." (found 2026-12-22).
+- A generic verdict on the work; a Dickens narrator would fix on one absurd physical detail of it rather than praise it in the abstract. Seen in a published essay: "The picture is prodigiously clever." (found 2026-12-22).
 ## Log
 
 - 26/08/2026 - added. Samples pulled verbatim from The Uncommercial Traveller (1860-69), Project Gutenberg #914 via tools/gutenberg_shots.py.

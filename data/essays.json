@@ -5453,5 +5453,19 @@
     "provider": "gemini",
     "scored_by": "claude/100",
     "reread": "2026-12-22"
+  },
+  {
+    "date": "2026-12-22",
+    "thinker": "dickens",
+    "name": "Charles Dickens",
+    "dates": "1812-1870",
+    "object": "The Matrix (1999)",
+    "verdict": "liberty as tailoring",
+    "score": 2.6,
+    "essay": "That hole in the back of the young man's neck has followed me home through three miles of wet streets, and I have caught myself peering behind the collar of every clerk at every crossing, as though he might be stoppered there like a cask. The picture is prodigiously clever. It hangs a man in the air and walks all round him at its leisure, as a butcher walks round a side of beef; it bends a spoon with more solemnity than many a parish has bestowed upon an alderman's funeral; and it dresses rebellion in such long black coats, and such very small black spectacles, that liberty appears to be chiefly a matter of tailoring. Yet it means what it says. It would have us feel that to be fed, soothed, deceived and drained for another's profit is an abominable wrong, and I felt it, hotly. But what of the guards in that marble hall? They were sleepers too. They were the very souls to be delivered! They had stood all day at a dull post, very likely with aching feet, and down they go by the dozen, to a thumping music, amid such a handsome shower of chipped pillar that we are invited to clap. Deliver them, sir! Deliver them, by all means, but have the goodness not to shoot them first.",
+    "generated": "2026-12-22T22:05:49+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-22"
   }
 ]
