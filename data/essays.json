@@ -5467,5 +5467,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-22"
+  },
+  {
+    "date": "2026-12-23",
+    "thinker": "tolstoy",
+    "name": "Leo Tolstoy",
+    "dates": "1828-1910",
+    "object": "airport security",
+    "verdict": "sin against brotherhood",
+    "score": 0.6,
+    "essay": "A man who consents to be stripped and searched by order of the state, and who consents to search his brother at the command of an official, has abandoned the primary duty of human life, which is to love and trust other men. Men have established a system in which every traveller is treated as a murderer and every guard is turned into a servant of violence. The wealthy submit to this humiliation without complaint because they care only for their own comfort and speed, desiring to be carried swiftly from one place to another so that they may live in idleness upon the labour of the peasants who grow their grain and the workers who build their machines. To maintain this speed, they agree to remove their shoes, open their bags, and stand before iron instruments like cattle. Meanwhile, the guards, who are themselves drawn from the poor, are condemned to spend their days in senseless and degrading toil, peering into the possessions of strangers and treating every neighbour with suspicion. This whole arrangement rests upon a lie. It relies on the false belief that security can be bought by force and that men can be protected from violence by committing violence against the dignity of their brothers. It is a sin against human brotherhood.",
+    "generated": "2026-12-23T01:25:43+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-23"
   }
 ]
