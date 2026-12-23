@@ -5495,5 +5495,19 @@
     "provider": "gemini",
     "scored_by": "claude/100",
     "reread": "2026-12-23"
+  },
+  {
+    "date": "2026-12-23",
+    "thinker": "whitman",
+    "name": "Walt Whitman",
+    "dates": "1819-1892",
+    "object": "Wikipedia",
+    "verdict": "love these people",
+    "score": 8.6,
+    "essay": "Rain all forenoon; went to Wikipedia for one fact about the shad, their month for running up the Delaware, and did not get up again till I had to light the lamp. Shad to herring, herring to salt, salt to Syracuse, Syracuse to the Erie Canal--then locks, mules, towpaths, Irish diggers, cholera, John Snow, the Broad Street pump. A woodcut of the pump. Dinner cold on the chair. Afterward to the back pages, where the talk is, and there I stuck fastest of all. One Dave in Ohio holds the bridge was opened in June; a woman signing herself Marsh Hen says August, and fetches up a county gazette, page 41; Dave looks, thanks her, mends it himself. A schoolboy (I take him for one) has put his cousin into the list of Famous Natives--out again in two minutes. Somebody all on fire about beetles. Somebody patiently setting commas to rights in the article on gaskets, on gaskets! No pay that I can hear of, no brass plate, hardly a right name among them. I confess I love these people--the quarrelers too, the beetle man, the comma hand. Found my month, April and May. Then on to lighthouses, lenses, whale-oil, New Bedford, rope-walks, hemp, and the rain stopt and I never noticed when.",
+    "generated": "2026-12-23T21:58:22+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-23"
   }
 ]

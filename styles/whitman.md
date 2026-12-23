@@ -93,6 +93,9 @@ Source: Specimen Days (1882), Project Gutenberg #8813
 - This is a flat evaluative verdict on the scene; Whitman's delight would come through the seen things (the buzzing phone, the thumbs-up, the dots), not through a stated opinion about them. Seen in a published essay: "I like it. I say so plainly." (found 2026-12-03).
 - This is an abstract summing-up of the scene as a theme (inclusion); Whitman would name the people on the porch and their things rather than state what the scene means. Seen in a published essay: "Nobody is left out on the porch." (found 2026-12-03).
 - 'The clan' is an abstract collective standing in for the seen people; Whitman would name the individual cousins, aunts, or voices he actually hears. Seen in a published essay: "the voices of the clan jostling in" (found 2026-12-03).
+- "I confess" is an embarrassed hedge; Whitman states his delight outright and unembarrassed, so the line should simply say he loves them and go on to the things. Seen in a published essay: "I confess I love these people--the quarrelers too, the beetle man, the comma hand." (found 2026-12-23).
+- The parenthetical hedge weighs the identification; Whitman would name the schoolboy as seen, with no qualifying aside about how sure he is. Seen in a published essay: "a schoolboy (I take him for one)" (found 2026-12-23).
+- "All on fire" is a figure standing in for the seen man; Whitman would name the beetles or the man's actions as he saw them. Seen in a published essay: "Somebody all on fire about beetles." (found 2026-12-23).
 ## Log
 
 - 26/08/2026 - added. Samples pulled verbatim from Specimen Days (1882), Project Gutenberg #8813 via tools/gutenberg_shots.py.
