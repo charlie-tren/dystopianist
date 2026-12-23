@@ -5481,5 +5481,19 @@
     "provider": "gemini",
     "scored_by": "claude/100",
     "reread": "2026-12-23"
+  },
+  {
+    "date": "2026-12-23",
+    "thinker": "nietzsche",
+    "name": "Friedrich Nietzsche",
+    "dates": "1844-1900",
+    "object": "podcasts",
+    "verdict": "refinement of cowardice",
+    "score": 0.7,
+    "essay": "I distrust the man who cannot walk across a room without a voice plugged into his skull: he has traded his own solitude for the endless chatter of strangers. He does not seek truth in these long, whispering recordings: he seeks an antidote to silence. Silence is the mirror of his own nullity: therefore he fills it with comfortable talk—the idle banter of two fools pretending to explain the world. I have observed these listeners in the streets: they move through the crowd like sleepwalkers, eyes staring into nothing, ears bound to a synthetic companion. This is the latest refinement of cowardice: to carry one's own herd in a pocket. He hires a phantom neighbour: a companion who will never judge him, never challenge his small prejudices, and never speak unless summoned. He calls it instruction, or leisure, or self-improvement: I call it the total flight from oneself. Give this creature ten minutes of absolute quiet on a mountain path, and his spirit collapses under the weight of its own emptiness. He requires these talking shadows: they are crutches for a soul that cannot stand alone.",
+    "generated": "2026-12-23T18:03:11+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-23"
   }
 ]
