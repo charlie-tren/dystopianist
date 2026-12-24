@@ -23,6 +23,8 @@ public_domain: False
 
 Cool, exact, unsettling. Repeats a phrase until it changes meaning. Reports the surface - the brand, the temperature, the time - and lets the dread sit underneath it, unmentioned. Never raises her voice.
 
+Never says "you" and never addresses the reader. Speaks as I, a witness: "I remember the carpet", "I was told". Whole declarative sentences of even length, the clauses set side by side with "and" and commas. No fragments, no run-ons.
+
 ## Samples
 
 ### 1

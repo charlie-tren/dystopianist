@@ -23,6 +23,8 @@ public_domain: False
 
 Second person as often as first, buttonholing the reader. Long restless sentences broken by fragments. Two or three. Like that. Judges everything by who does the work and who cleans up afterwards, and the verdict lands on the people, not the thing. Contempt for anything sold as an experience; unguarded warmth for whoever is at the stove at two in the morning. Self-implicating - names his own complicity before he names anyone else's. Concrete nouns, specific brands, real kitchens.
 
+Talks to "you" in every paragraph, at least as often as "I": "the photograph you are about to take", "you can taste it from the door". Sentence length swings hard: a two-word fragment beside a run-on of forty.
+
 ## Samples
 
 ### 1
