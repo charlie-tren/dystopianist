@@ -5509,5 +5509,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-23"
+  },
+  {
+    "date": "2026-12-24",
+    "thinker": "wilde",
+    "name": "Oscar Wilde",
+    "dates": "1854-1900",
+    "object": "reclining a seat on a plane",
+    "verdict": "selfishness gracefully practised",
+    "score": 8.8,
+    "essay": "Consideration for one’s neighbours is the ruin of modern travel. A man who respects the knees of the person behind him has already surrendered his dignity. The small silver button invites us to conquer two inches of alien territory. It is always a pleasure to press it. Courtesy is an admirable virtue in those who have nothing better to offer. High above the earth, politeness becomes a terrible inconvenience. To tilt oneself backwards into another person’s lap is simply a practical lesson in geography. One asserts one’s own presence by diminishing theirs. There are those who complain of the intrusion, of course. But the squeamish are always tedious when they are uncomfortable. They mistake a minor adjustment of posture for a moral injury. True refinement consists in ignoring the spilled tea upon their tray. Selfishness has been unjustly maligned by people who lack the courage to practise it gracefully. Nature did not intend us to sit upright in the sky. If she had, she would have provided us with stiffer spines. As it is, a gentle inclination of the seat restores the proper order of things. One slumbers peacefully while the world behind collapses.",
+    "generated": "2026-12-24T01:28:49+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-24"
   }
 ]
