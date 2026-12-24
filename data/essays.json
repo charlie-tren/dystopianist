@@ -5523,5 +5523,19 @@
     "provider": "gemini",
     "scored_by": "claude/100",
     "reread": "2026-12-24"
+  },
+  {
+    "date": "2026-12-24",
+    "thinker": "nietzsche",
+    "name": "Friedrich Nietzsche",
+    "dates": "1844-1900",
+    "object": "group chats",
+    "verdict": "collective anaesthesia",
+    "score": 0.7,
+    "essay": "I distrust this incessant digital murmur: it is the supreme refuge of the weak. Men incapable of a single hour of solitary thought assemble in these invisible parlours to pool their insignificance. Here, every petty impulse finds an instant chorus: the individual surrenders his judgment to the rhythm of the swarm. One does not speak to be heard: one speaks to escape the terror of one's own silence. Look at this endless chatter: a collective anaesthesia designed to render every mind equally flat, equally harmless. The strong spirit demands friction, solitude, the dangerous isolation where genuine thought is forged; the herd demands constant contact, mutual reassurance, the warm humidity of shared distraction. To be constantly available to everyone is to belong to no one, least of all to oneself. I see in this mechanical chatter not connection, but a terrified retreat from solitude. They have built a sanctuary where no single voice can dominate, where no sharp opinion survives without being diluted by fifty fools: it is the absolute democracy of the trivial. A man immersed in this perpetual noise does not think--he merely echoes.",
+    "generated": "2026-12-24T18:01:33+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-24"
   }
 ]
