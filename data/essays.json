@@ -5537,5 +5537,19 @@
     "provider": "gemini",
     "scored_by": "claude/100",
     "reread": "2026-12-24"
+  },
+  {
+    "date": "2026-12-24",
+    "thinker": "kafka",
+    "name": "Franz Kafka",
+    "dates": "1883-1924",
+    "object": "Titanic (1997)",
+    "verdict": "rationed fear",
+    "score": 2.2,
+    "essay": "The steward at the barred gate has not, so far as I can tell, been told to drown anyone; he has been told only that the passengers from below are to wait, and as no second instruction reaches him, although the water may by this time be supposed to have reached those who could have given it, he continues, politely at first and later less politely, to ask them to return to the main stairwell, where they will be attended to. I would willingly have remained with this man for the whole of the three hours. The film, however, requires that my attention be given chiefly to R. and J., who pass through such gates, and I am permitted to fear for the others only on condition, never expressly stated but renewed each time the music rises, that I fear more for these two. I have tried to comply. The ship has been built with such care, every plate and banister, that its destruction can be followed stage by stage, and yet at each stage I find myself looking past J.'s face for the steward, to learn whether he still has his key, and whether anyone has come to him, or is on the way, or has been sent for, while R., now very old, is still being heard by men who came about a diamond.",
+    "generated": "2026-12-24T22:01:47+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-24"
   }
 ]
