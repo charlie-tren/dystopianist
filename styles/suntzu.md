@@ -105,6 +105,7 @@ exists - a guess about a failure is worth much less than a quotation of it.
 - The clause after the semicolon explains what the crowd will do instead of issuing the instruction; the voice would prescribe directly, e.g. 'Against a silent crowd on a road, take no stock of it.' Seen in a published essay: "If his followers are many and silent, they are a crowd on a road; they will not follow him off it." (found 2026-12-19).
 - A witty closing image built for effect; the voice would end on the plain order, e.g. 'Use him as the farmer uses the wind: set the sail, take the day.' Seen in a published essay: "and do not build your house upon it." (found 2026-12-19).
 - A descriptive classification with no instruction; the voice would name the kinds and direct the commander's handling of each. Seen in a published essay: "Those who live by the following of strangers are of three kinds." (found 2026-12-19).
+- The 'or' offers two courses for one case, which hedges; the voice gives one flat verdict per case, so it should pick one course and order it. Seen in a published essay: "Speak to him softly, or lower your own after looking behind." (found 2026-12-25).
 ## Log
 
 - 11/09/2026 - added at Charlie's request alongside Confucius. Two real samples off

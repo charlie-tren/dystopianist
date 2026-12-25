@@ -5551,5 +5551,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-24"
+  },
+  {
+    "date": "2026-12-25",
+    "thinker": "suntzu",
+    "name": "Sun Tzu",
+    "dates": "c. 544-496 BC",
+    "object": "reclining a seat on a plane",
+    "verdict": "lower by degrees",
+    "score": 6.4,
+    "essay": "1. There are four passages: the short, the meal, the day and the night. 2. In the short passage, remain upright. 3. In the meal, remain upright until the last tray is taken; if your seat is already lowered, raise it. 4. In the day, look behind you before you touch the button. 5. If the one behind has opened a machine, ask him, and wait while he moves it. 6. If his knees already press your back, stay as you are. 7. If he is tall and says nothing, lower only by half. 8. In the night, when the lamps are put out, recline. 9. Lower the back by degrees, as the archer unstrings his bow. 10. If the one in front lowers his seat upon you, do not strike it or push it with your knees. Speak to him softly, or lower your own after looking behind. 11. If the one behind asks you to rise, rise a little. 12. If he demands it in anger, answer in a low voice and call the attendant. 13. If he sleeps, do not wake him to ask; lower slowly and stop at the first resistance. 14. When the wheels are to descend, raise your seat before you are told.",
+    "generated": "2026-12-25T01:19:38+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-25"
   }
 ]
