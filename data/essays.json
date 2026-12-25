@@ -5565,5 +5565,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-25"
+  },
+  {
+    "date": "2026-12-25",
+    "thinker": "franklin",
+    "name": "Benjamin Franklin",
+    "dates": "1706-1790",
+    "object": "dating apps",
+    "verdict": "profit from failure",
+    "score": 2.4,
+    "essay": "A young man of my lodging-house paid thirty dollars a month to a dating app, and laid out upon it near an hour every evening; which, reckon'd over a year, came to three hundred and sixty dollars and some fifteen whole days, a sum for which he might have learnt French and been agreeable in it. I sat by him on several occasions, being curious, and not altogether unwilling to be of assistance in judging the ladies. He dismiss'd them at the rate of twenty in a minute, upon the evidence of a portrait; those who answer'd him commonly did so with a single word, and he repaid them in the same coin. The scheme has one real merit, that it shows a bashful person who in the town is willing to be address'd; and I, who in my youth made some blunders for want of that intelligence, do not despise it. But the proprietor is paid so long as the customer continues unsuited, and loses two subscribers by every happy match; I would no more expect him to hasten it than expect my surveyor to finish a road for which he drew wages by the day. I advis'd the young man to join a club, where he might be found tolerable by degrees. He has so far only rais'd his subscription.",
+    "generated": "2026-12-25T18:01:27+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-25"
   }
 ]

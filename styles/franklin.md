@@ -57,6 +57,7 @@ Source: The Autobiography of Benjamin Franklin, Project Gutenberg #20203
 - 'Film' is an anachronistic word for Franklin's mouth; he would name the entertainment as a play, show, or performance. Seen in a published essay: "The film laughs at the happy ending, and then supplies one" (found 2026-11-12).
 - 'Tablet' in the sense of a lit screen device is a modern usage. Franklin would name the thing in terms he could know, such as a small slate, board, or written paper. Seen in a published essay: "my fellows sat each with his eyes upon a small glowing tablet" (found 2026-11-21).
 - 'Terminal' as a building for travellers is a twentieth-century usage. Franklin would say the station, the house, or the office of departure. Seen in a published essay: "set apart in the upper part of the terminal" (found 2026-11-21).
+- 'Dating app' is a modern coinage Franklin could not name; he would describe the thing in terms he knew, such as a matrimonial registry or an agency for matches. Seen in a published essay: "A young man of my lodging-house paid thirty dollars a month to a dating app" (found 2026-12-25).
 ## Log
 
 - 28/08/2026 - added at Charlie's request from a list of sixteen. Real prose, two passages from the Autobiography via `tools/gutenberg_shots.py`.
