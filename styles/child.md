@@ -77,6 +77,7 @@ Source: pastiche written for this repo (still in copyright)
 - The impersonal 'the people' and 'nobody' keep the reader at arm's length; Child would speak to the reader directly and warmly, e.g. 'and you will want to thank them, so do'. Seen in a published essay: "But the people at the machines are doing a tiring, exacting job, watching and watching, and nobody thanks them." (found 2026-11-18).
 - 'People' as a detached third party reads as a commentator's aside; Child would address the reader, e.g. 'and you will be astonished how few folk have grasped it'. Seen in a published essay: "I am astonished how few people have grasped it." (found 2026-11-18).
 - The detached third-person 'the people' makes this a commentator's aside. Child would address the reader directly, e.g. 'and you will be astonished how many folk think a cut finger is improved by suffering it in silence.' Seen in a published essay: "I have never understood the people who think a cut finger is improved by being suffered in silence." (found 2026-12-10).
+- The reaction is vague and muted where Child would be exact and exclamatory, e.g. saying what exactly alarms her and sounding delighted, not 'a bit' alarmed. Seen in a published essay: "I find this very funny, and also a bit alarming." (found 2026-12-25).
 ## Log
 
 - 28/08/2026 - added at Charlie's request from a list of sixteen, explicitly as a counterweight to Bourdain: delight where he is appalled. In copyright, so both samples are pastiche.

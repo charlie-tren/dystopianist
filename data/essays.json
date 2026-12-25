@@ -5579,5 +5579,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-25"
+  },
+  {
+    "date": "2026-12-25",
+    "thinker": "child",
+    "name": "Julia Child",
+    "dates": "1912-2004",
+    "object": "the step counter",
+    "verdict": "bedtime, not dinner",
+    "score": 3.8,
+    "essay": "You paced round the dining table last night in your bathrobe, didn't you, to coax that little number up to a handsome round figure! I find this very funny, and also a bit alarming. A walk is something you take to the fish market because you want a fine piece of halibut, and you come home with pink cheeks, a ferocious appetite and the fish. What have you brought home from the dining table? Now, I will grant the thing its use, and gladly. If you have been sitting since breakfast and honestly believe you have been dashing about all day, it will set you straight, and you need that, just as you need an oven thermometer when your oven has been fibbing to you for years. Read it, learn what an idle day looks like, and then get up! But you do not stand gazing at the thermometer all through dinner. The counter cannot tell a hill from a hallway as your knees can, and it has no notion whether you saw the first asparagus of spring or merely trudged past it, staring at your wrist. So consult it at bedtime, if you must. During the walk, look up! Sniff the bakery, poke the melons, take the long way by the river, and enjoy your legs while you're using them.",
+    "generated": "2026-12-25T21:58:18+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-25"
   }
 ]
