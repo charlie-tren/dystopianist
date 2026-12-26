@@ -5621,5 +5621,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-26"
+  },
+  {
+    "date": "2026-12-26",
+    "thinker": "tolstoy",
+    "name": "Leo Tolstoy",
+    "dates": "1828-1910",
+    "object": "alarm clocks",
+    "verdict": "pure coercion",
+    "score": 0.9,
+    "essay": "A man who awakens by the unnatural violence of a ringing mechanism does not wake because his body has rested or because his conscience calls him to serve his neighbour. He is forced out of sleep by an iron machine designed to drive him into premature labour. In a civilised and simple life, a man rises when the sun demands that he cultivate the soil, or when his family requires his care. But the educated and wealthy classes, having built a false order of factories and offices, required a tool to compel thousands of workers to begin their toil at an arbitrary hour. This mechanical instrument serves only to enforce that compulsion. It deprives the worker of his natural rest and forces him to hurry into the service of those who live by his exertion. The peasant who grows the wheat understands that work must follow the order of nature, but the man in the town submits his daily life to a spring and a hammer. By obeying this iron device every morning, he consents to the lie that his time belongs to the owners of trade rather than to his own soul. It is an instrument of pure coercion, created to maintain an unnatural system of labour.",
+    "generated": "2026-12-26T20:58:07+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-26"
   }
 ]
