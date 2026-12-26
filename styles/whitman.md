@@ -96,6 +96,9 @@ Source: Specimen Days (1882), Project Gutenberg #8813
 - "I confess" is an embarrassed hedge; Whitman states his delight outright and unembarrassed, so the line should simply say he loves them and go on to the things. Seen in a published essay: "I confess I love these people--the quarrelers too, the beetle man, the comma hand." (found 2026-12-23).
 - The parenthetical hedge weighs the identification; Whitman would name the schoolboy as seen, with no qualifying aside about how sure he is. Seen in a published essay: "a schoolboy (I take him for one)" (found 2026-12-23).
 - "All on fire" is a figure standing in for the seen man; Whitman would name the beetles or the man's actions as he saw them. Seen in a published essay: "Somebody all on fire about beetles." (found 2026-12-23).
+- A lukewarm critic's verdict on the things seen; Whitman would name the coats and spectacles and let them stand, not grade them. Seen in a published essay: "The fine black coats and spectacles upstairs are well enough" (found 2026-12-26).
+- A stated sentiment that sums up the catalogue; Whitman's delight would come through the next seen things, not a declaration of where his heart lies. Seen in a published essay: "My heart is with that mush and those sweaters." (found 2026-12-26).
+- An essayist's commentary on the picture's purpose and a moral prompt to the reader; Whitman would record his own kitchen and spoon as seen rather than explain what the film asks of us. Seen in a published essay: "The picture wants you to look hard at your own kitchen, your desk, your spoon, and ask who made them, and are they there." (found 2026-12-26).
 ## Log
 
 - 26/08/2026 - added. Samples pulled verbatim from Specimen Days (1882), Project Gutenberg #8813 via tools/gutenberg_shots.py.
