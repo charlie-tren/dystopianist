@@ -5607,5 +5607,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-26"
+  },
+  {
+    "date": "2026-12-26",
+    "thinker": "child",
+    "name": "Julia Child",
+    "dates": "1912-2004",
+    "object": "Paddington (2014)",
+    "verdict": "comedy with method",
+    "score": 9.0,
+    "essay": "Watch that bear in the bathroom with the toothbrushes and you will learn how a comic scene ought to be built! One small, sensible mistake goes in, then another on top of it, each perfectly reasonable if you have never met a toilet, until you are riding the bathtub down the stairs and shrieking with joy. That is method. Somebody measured everything. You can see the same care in the fur, wet or dry, and in that tree painted up the stairwell, which tells you how the household is feeling without a word of lecture. The lady with the knives and the stuffing I could do without! She is played with great polish, but she brings in a big noisy chase when you were already happily occupied, like a heavy sauce poured over a good fresh fish. You do not need a museum full of peril to care whether this creature finds a home. You care the moment Mr. Brown starts calculating the risks of him, because you have fussed that way yourself, haven't you? And that is what the picture is after. It wants you to open the door before you have every guarantee. Do it! Expect water on the floor and marmalade in unlikely places, and fetch a mop. What a delicious thing to be asked!",
+    "generated": "2026-12-26T18:01:08+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-26"
   }
 ]
