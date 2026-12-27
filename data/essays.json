@@ -5635,5 +5635,19 @@
     "provider": "gemini",
     "scored_by": "claude/100",
     "reread": "2026-12-26"
+  },
+  {
+    "date": "2026-12-27",
+    "thinker": "russell",
+    "name": "Bertrand Russell",
+    "dates": "1872-1970",
+    "object": "emojis",
+    "verdict": "a kinder method",
+    "score": 7.2,
+    "essay": "Yesterday I sent a friend a small yellow face weeping with laughter. My own face at the time was that of a man reading a gas bill. I felt no shame, and on reflection I see no cause for any. We are told that these pictures corrupt sincerity. They could do so only if there had been much sincerity to corrupt. People have always laughed politely at dull stories; I have done it through whole dinners, and it hurt my jaw. The new method is kinder to the jaw. It gives the other person what he wants, which is to be thought amusing, at almost no cost to the giver. It is also said that a civilised person should put his feelings into words. I have known people who did. They took a long time, and the feelings were seldom improved by the journey. A man who is angry and writes three pages will discover fresh grievances on the second; a man who sends a scarlet face has finished, and may go to lunch. The danger lies elsewhere. A red heart is now so cheap that we bestow it on a neighbour's new fence. Those who love us may want something more. I suggest washing up.",
+    "generated": "2026-12-27T00:46:35+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-27"
   }
 ]
