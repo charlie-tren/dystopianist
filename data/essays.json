@@ -5663,5 +5663,19 @@
     "provider": "gemini",
     "scored_by": "claude/100",
     "reread": "2026-12-27"
+  },
+  {
+    "date": "2026-12-27",
+    "thinker": "thompson",
+    "name": "Hunter S Thompson",
+    "dates": "1937-2005",
+    "object": "dating apps",
+    "verdict": "ransom racket",
+    "score": 0.6,
+    "essay": "Some swine in a fleece vest is watching my thumb, I know it, he has been watching since breakfast, clocking every twitch and hesitation while I sit hunched in a truck stop booth with the blinds pulled, flinging strangers left and right like a deranged blackjack dealer, here a dental hygienist, there a man holding a dead pike, then forty women who love tacos and adventure and will apparently die without a partner in crime, and just when my knuckle seizes and my eyes boil and I am ready to crawl off and marry a fire hydrant, the filthy contraption coughs up one radiant face and announces that she likes me, ME, but I will have to pay $29.99 to find out who the hell she is. Ransom! The pimps of the Match Group have kidnapped the entire mating instinct of the Republic, stuffed it in the trunk of a leased Tesla, and are mailing it back to us one blurry ear at a time, grinning like hyenas at a tax seminar, because the last thing these greedheads want is two happy people deleting the thing and going home to rut in peace and argue about curtains. That would be a lost account. That would be mutiny. I paid, of course. She was a robot from Belarus.",
+    "generated": "2026-12-27T21:28:31+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-27"
   }
 ]
