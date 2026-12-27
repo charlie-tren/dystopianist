@@ -5649,5 +5649,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-27"
+  },
+  {
+    "date": "2026-12-27",
+    "thinker": "nietzsche",
+    "name": "Friedrich Nietzsche",
+    "dates": "1844-1900",
+    "object": "the hot shower",
+    "verdict": "liquid sloth",
+    "score": 0.7,
+    "essay": "I distrust every modern contrivance that promises to reconcile man with his own skin through thermal flattery: warm water cascading over a crouching spine is no cleansing, but a baptism of cowardice. The body flees the crisp, invigorating bite of the torrent, preferring to construct a tiled closet: there nature is tamed into an obedient domestic trickle. Look at this creature as he steps into his artificial summer: his muscles slacken, his resolve dissolves, his flesh forgets the vital discipline of frost. He calls this coddling a daily necessity—a transparent confession of weakness. The soft man cannot endure the cold sharpness of existence for ten minutes without demanding that the elements be boiled down to suit his frail nerves. He stands beneath the steaming torrent, washed of all tension—stripped of every capacity for resistance. I have watched this ritual of heat: it is the systematic unstringing of the human bow. He steps out of his foggy sanctuary into the cold air not purified, but fragile, drained, ready to yield to the first harsh wind: he has traded his instinct for a moment of liquid sloth.",
+    "generated": "2026-12-27T18:01:42+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-27"
   }
 ]
