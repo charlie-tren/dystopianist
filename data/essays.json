@@ -5677,5 +5677,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-27"
+  },
+  {
+    "date": "2026-12-28",
+    "thinker": "montaigne",
+    "name": "Michel de Montaigne",
+    "dates": "1533-1592",
+    "object": "escape rooms",
+    "verdict": "manufactured captivity",
+    "score": 4.4,
+    "essay": "I gave good money this afternoon to be shut in a chamber from which, as I was assured at the threshold, I might be let out whenever I pleased; and yet within a quarter of an hour I was upon my knees, groping beneath a false stove for a key, with such heat and ill temper as I do not remember bestowing upon any affair of my own household. I am slow at ciphers, and have a poor memory for what I saw but a moment before, so that I turned the same book over three times while a young woman of our company, who had hardly spoken at supper, opened one lock after another; I was glad of it, or I believe I was, though I notice that I took some pains to mention that it was I who had first remarked the book. It seemed to me at first a childish thing, to manufacture a captivity when there are so many to be had for nothing; but then my own perplexities are seldom furnished with a key, nor does any voice from the ceiling take pity on me when I have stood long enough like an ass, and I can conceive that a man might wish, for an hour, to be puzzled by someone who means him to succeed, although I asked for that voice rather sooner than my companions would have liked, and am not certain that",
+    "generated": "2026-12-28T01:04:44+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-28"
   }
 ]

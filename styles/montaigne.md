@@ -57,6 +57,7 @@ Source: Essays, trans. Charles Cotton, Project Gutenberg #3600
 - The claim is stated as a settled general truth, though the 'in my experience' anchor is there. Montaigne would hedge it further in the first person (e.g. 'it seems to me that talk is...') and leave it open. Seen in a published essay: "Talk, in my experience, is the fittest exercise of the mind;" (found 2026-12-06).
 - This is a polished, symmetrical epigram that closes its own argument. Montaigne would let the comparison trail into qualification or a concrete example rather than finish on a crafted reversal. Seen in a published essay: "this thing seems to me to be the second dressed as the first" (found 2026-12-18).
 - The line announces its own openness, which reads as a writer performing irresolution. Montaigne would simply leave the doubt standing, without a sentence that comments on his own unfinishedness. Seen in a published essay: "and I put the question down unfinished." (found 2026-12-18).
+- This is a neat, balanced general maxim about the world, stated flatly and closing its sentence on a crafted antithesis; Montaigne would anchor it in his own habit or hedge it (e.g. 'it seemed to me, though I may be wrong, that...') and let it trail off. Seen in a published essay: "to manufacture a captivity when there are so many to be had for nothing" (found 2026-12-28).
 ## Log
 
 - 25/08/2026 - added. Two real passages from the Cotton translation.
