@@ -5705,5 +5705,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-28"
+  },
+  {
+    "date": "2026-12-29",
+    "thinker": "twain",
+    "name": "Mark Twain",
+    "dates": "1835-1910",
+    "object": "The Matrix (1999)",
+    "verdict": "handsome lie",
+    "score": 6.6,
+    "essay": "The fellow I felt for in The Matrix was the scoundrel with the steak. I know he is a traitor and a murderer, and I don't hold with either before supper. But the good people had just shown me what they eat, which looks like something a sick cat left in a bowl, and after that I was open to hearing the other side. The picture wants you to choose the truth, and it wants it badly. Then it goes and makes the lie so handsome that a body can hardly keep his mind on his duty. In the truth everybody has a sweater with holes in it. In the lie they get long black coats, and spectacles that stay on through a somersault, and the whole world stops and walks politely around a woman in mid-kick so you can admire her from the back porch side. I enjoyed it like a pig enjoys an open garden gate. I'm too thick to follow all the talk about what's real. The bald gentleman explained it at such length, and so kindly, that I agreed with him just to be let go. But I did gather that once a man wakes up and sees that nothing around him is genuine, the first thing his new wisdom calls for is a tremendous quantity of guns.",
+    "generated": "2026-12-29T01:07:46+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-29"
   }
 ]
