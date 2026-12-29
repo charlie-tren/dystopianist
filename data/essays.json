@@ -5747,5 +5747,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-29"
+  },
+  {
+    "date": "2026-12-29",
+    "thinker": "adams",
+    "name": "Douglas Adams",
+    "dates": "1952-2001",
+    "object": "influencers",
+    "verdict": "almost perfectly sealed",
+    "score": 1.2,
+    "essay": "The difficulty with asking a friend which saucepan to buy was always that the friend had only one saucepan, had owned it since a period of their life they were reluctant to discuss, and could say nothing about it beyond the fact that the handle got hot. This was honest, but it was no way to run an economy. What was plainly needed was a friend who had a new saucepan every morning, was thrilled by each of them, and had never been obliged to keep one long enough to burn anything in it, and such friends now exist in enormous numbers, speaking warmly and at close range to millions of people whose names they will, through no fault of their own, never learn. They are frequently paid for this, and are required to say so, which they do in the bright, hurried manner of someone mentioning a small fire in order to get on to the good news, and the audience, having reasoned that nobody would pay a person to talk about saucepans unless that person was very widely believed, goes ahead and believes them. The system is almost perfectly sealed. Its one weakness is that the friend, on needing a saucepan of her own, one that will actually have to cope with porridge, is quite likely to ring her sister.",
+    "generated": "2026-12-29T22:44:25+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-29"
   }
 ]
