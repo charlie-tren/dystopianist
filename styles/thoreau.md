@@ -69,6 +69,7 @@ Source: Walden (1854), Project Gutenberg #205
 - This is abstract moral pronouncement with no number, price, hour of labour or observed thing to anchor it. Thoreau's judgements of value are always weighed against a concrete cost. Seen in a published essay: "It is a commons, and I honor a commons." (found 2026-12-07).
 - The figure is asserted without a sum. Thoreau would show the multiplication (forty customers, the minutes each spends, the weekly count) so the reader can check it against the four dismissed clerks. Seen in a published essay: "That is some three hundred hours of unpaid labour in a week, stacked up in the aisles" (found 2026-12-19).
 - The comparison rests on the store's $2.42 wage cost, which is not what the narrator paid. Thoreau would weigh the narrator's own cost in his own terms, such as minutes of his life set against the $3.10 loaf. Seen in a published essay: "I had thus paid nearly as much in suspicion as in bread." (found 2026-12-19).
+- The thrush's loss is the essay's most important judgement, but it is left as a rental metaphor with no figure. Thoreau would price the displaced bird's hours or the room's worth in cents, as he does with the $14.95 and the seventeen phrases. Seen in a published essay: "He had let the same room twice, and the first tenant, who asked no rent, was turned into the street." (found 2026-12-29).
 ## Log
 
 - 26/08/2026 - added. Samples pulled verbatim from Walden (1854), Project Gutenberg #205 via tools/gutenberg_shots.py.

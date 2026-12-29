@@ -5733,5 +5733,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-29"
+  },
+  {
+    "date": "2026-12-29",
+    "thinker": "thoreau",
+    "name": "Henry David Thoreau",
+    "dates": "1817-1862",
+    "object": "audiobooks",
+    "verdict": "rome bought cheap",
+    "score": 1.8,
+    "essay": "My neighbor split oak on Saturday from two o'clock until dusk while a hired voice read him the fall of Rome, and I confess the voice was a fine one, grave and unhurried, which gave the Latin names their full weight and never once stopped to spit. He paid $14.95 for twelve hours of it. At his wage of $18 an hour at the feed store, that is not quite fifty minutes of lifting sacks, or some four minutes' labor for each hour of a patient scholar at his ear; and I, who have stood ankle-deep in March water to hear a frog finish his remarks, cannot call it anything but a marvel that a man may have Rome so cheap. But he reckons the hearing free, because his hands were busy already. His ears were not vacant. At twenty past six a wood thrush began in the hemlock not thirty feet behind him, and I counted seventeen phrases, no two delivered alike, while he stood among his billets frowning over some emperor. He had let the same room twice, and the first tenant, who asked no rent, was turned into the street. He is now exceedingly well read to. It is a sound bargain only for one who has nothing else to listen to.",
+    "generated": "2026-12-29T18:01:35+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-29"
   }
 ]
