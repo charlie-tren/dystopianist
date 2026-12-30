@@ -5761,5 +5761,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-29"
+  },
+  {
+    "date": "2026-12-30",
+    "thinker": "dickinson",
+    "name": "Emily Dickinson",
+    "dates": "1830-1886",
+    "object": "escape rooms",
+    "verdict": "a polite doom",
+    "score": 2.2,
+    "essay": "To purchase a Captivity, and pay a Shilling for the Latch, is a curious Thrift. We sit in a small Parlor that someone else has contrived to resemble a Cellar or a Crypt, and search the drawer for a Cipher hidden on purpose to be found. A Brass Key under a Saucer feels urgent because the Clock on the wall is loud. The soul—which is usually locked without any Key at all—finds a wild Relief in a Padlock that answers to simple Arithmetic. It is a polite Doom, where sixty Minutes will dissolve the Bolt whether the Riddle yields or fails. In authentic Solitude, no Warden stands behind the Mirror to whisper a Clue when the Darkness deepens. We adore the artificial Dungeon because it pretends our Imprisonment was an Option, and that the Latch opens into something larger than the Street we left. I have seen my Neighbors emerge into the Corridor, radiant with an easy Triumph—as if to untie a Knot made by a Tradesman for an Hour were the same as outwitting the Tomb.",
+    "generated": "2026-12-30T18:02:04+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-30"
   }
 ]
