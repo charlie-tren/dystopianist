@@ -5775,5 +5775,19 @@
     "provider": "gemini",
     "scored_by": "claude/100",
     "reread": "2026-12-30"
+  },
+  {
+    "date": "2026-12-30",
+    "thinker": "confucius",
+    "name": "Confucius",
+    "dates": "551-479 BC",
+    "object": "The Matrix (1999)",
+    "verdict": "idle hope",
+    "score": 2.2,
+    "essay": "The Master said, 'Cypher eats his meat knowing there is no meat, and his companions eat their thin gruel knowing it is gruel. I think more of those with the gruel. Yet I have spoken well of coarse rice and water, and when a good dish is set before me I have not always held to what I said.' The Master said, 'Neo lies back in a chair and rises knowing how to fight. To learn a thing in a year is good; to need ten years for it is no disgrace; to receive it while lying still, I can hardly call learning. When Morpheus throws him down, and he gets up and considers why he fell, there I begin to attend to him.' The Master said, 'The makers hold the woman in the air and carry our eyes around her, and they slow the bullets so that each may be seen passing. This is done with great care. One who examined a single angry word of his own from so many sides would be well advanced.' The Master said, 'The picture would have those who watch it doubt the street by which they walk home. To doubt the street and then look into one's own conduct is much; to doubt the street and merely hope to be the One is very little. I suspect that more will go looking for the long black coat than for their faults.'",
+    "generated": "2026-12-30T22:48:09+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-30"
   }
 ]
