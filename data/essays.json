@@ -5803,5 +5803,20 @@
     "provider": "gemini",
     "scored_by": "claude/100",
     "reread": "2026-12-31"
+  },
+  {
+    "date": "2026-12-31",
+    "thinker": "woolf",
+    "name": "Virginia Woolf",
+    "dates": "1882-1941",
+    "object": "airport lounges",
+    "verdict": "civilised waiting",
+    "score": 7.1,
+    "essay": "Consider the grey velvet armchair tucked beside the frosted pane, where a silver pot of tea steams beside a plate of tiny, triangular sandwiches. Here, behind heavy glass, the roaring turbines outside are reduced to a low, cat-like hum; the world moves in its furious labour, but we do not. We sit suspended between departures, sinking into muted carpets while a gilded clock ticks away hours that seem to belong to no town on earth. What is this curious sanctuary we buy with a paper stub? It is a room engineered for civilised waiting, where strangers sit shoulder to shoulder, pretending that their destinations do not press upon them. One sips gin; another turns a crisp newspaper, its pages rustling softly against the hush of carpeted aisles. Outside, the great iron birds roll across the tarmac under a bruised sky, carrying off luggage and lives, but inside, the colour of the light remains an even, golden afternoon. We are neither here nor there, but resting in the margin of a journey. When the chime sounds at last, calling us to our gate, we leave our empty cups on the polished table and step out, carrying the faint warmth of that quiet room upon our coats.",
+    "generated": "2026-12-31T18:01:28+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "revoiced": "2026-12-31",
+    "reread": "2026-12-31"
   }
 ]
