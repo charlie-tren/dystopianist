@@ -5818,5 +5818,19 @@
     "scored_by": "claude/100",
     "revoiced": "2026-12-31",
     "reread": "2026-12-31"
+  },
+  {
+    "date": "2026-12-31",
+    "thinker": "russell",
+    "name": "Bertrand Russell",
+    "dates": "1872-1970",
+    "object": "the hot shower",
+    "verdict": "pleasing self-deception",
+    "score": 7.2,
+    "essay": "I have never lost an argument in a hot shower. My opponent of the previous afternoon is there, in a manner of speaking; he states his case briefly and rather badly, and I reply at length. He has nothing further to say. This happens to me often, and I used to take it as proof that my mind works best in the morning. People say that a shower clears the head. It does nothing of the kind; it makes us pleased with whatever the head already contains. The body is warm, the door is shut, and no one can get a word in. Under these conditions a very ordinary opinion acquires great force. I have stepped out convinced that I could settle a boundary dispute between two nations, and have then been unable to find the towel. Yet I would not give it up. A man who has triumphed over his enemy at eight o'clock has less need to do so at ten. He may even be civil to him. Much harm is done by people who carry an unanswered speech about with them all day, and it is better delivered to the taps. They have heard several of mine. The hot water generally fails during the conclusion.",
+    "generated": "2026-12-31T22:41:47+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2026-12-31"
   }
 ]
