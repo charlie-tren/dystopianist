@@ -5789,5 +5789,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-30"
+  },
+  {
+    "date": "2026-12-31",
+    "thinker": "dickinson",
+    "name": "Emily Dickinson",
+    "dates": "1830-1886",
+    "object": "Wikipedia",
+    "verdict": "startling hospitality",
+    "score": 5.7,
+    "essay": "To keep a dictionary in the parlor is a quiet duty, but to leave the window open so the township may step through and alter the definition of the bee—is a startling hospitality. I used to think a fact was a stone, heavy enough to stay where the builder dropped it. Here, the stone is made of bread, and whoever walks past takes a crumb or leaves a crust. A scholar from London and a boy who has not yet scrubbed his knees may argue the height of a mountain on the same page, and neither leaves a signature to prove he was there. It turns truth into a fence mended in the dark, where a stranger adds a picket and another pulls one down. There is a strange terror in a book that never sleeps, whose pages turn while the house is quiet. One finds the history of a king tucked beside the habit of a moth, both written by a hand that vanished before the ink was dry. I am not sure I trust a consensus that changes with the cricket's chirp—yet when I want to know the year the frost first took the orchard, I go to the shelf where my neighbors left their crumbs.",
+    "generated": "2026-12-31T01:43:24+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2026-12-31"
   }
 ]
