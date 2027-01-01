@@ -5860,5 +5860,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2027-01-01"
+  },
+  {
+    "date": "2027-01-01",
+    "thinker": "orwell",
+    "name": "George Orwell",
+    "dates": "1903-1950",
+    "object": "Jaws (1975)",
+    "verdict": "the picture succeeds",
+    "score": 6.6,
+    "essay": "The mayor in his anchor-printed jacket is the most recognisable figure in the whole business. He is the man who tells you that the water is safe because the town cannot afford to lose the July holiday trade. Any seaside landlady or small shopkeeper understands him instantly. What makes the film effective is not the giant rubber fish, which looks absurd whenever it appears in full light, but the fact that it forces three utterly incompatible men into a small wooden boat. You have the nervous policeman who hates the sea, the rich young scientist with his expensive steel cage, and the old harpooner who smells of beer and salt fish and treats the monster as a personal enemy. When they get out onto the ocean, all the town politics fall away, and you are left with the ancient business of men trying to kill a beast with ropes and barrels. The picture succeeds because it relies on two plain facts: the panic of feeling something brush your leg in deep water, and the satisfaction of watching a hard-working man fight for his life against a brute force. It leaves you feeling that human ingenuity is a fragile thing when the water gets deep.",
+    "generated": "2027-01-01T22:48:34+00:00",
+    "provider": "gemini",
+    "scored_by": "claude/100",
+    "reread": "2027-01-01"
   }
 ]

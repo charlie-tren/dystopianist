@@ -105,6 +105,9 @@ Source: "Pleasure Spots" (1946), Fifty Orwell Essays, Project Gutenberg Australi
 - 'Something useful' is a vague abstraction that saves the writer from naming the gain; Orwell would say what the clerk actually got, such as a number found and a latch opened. Seen in a published essay: "yet he leaves the building feeling that he has done something useful" (found 2026-12-22).
 - 'Managed' and 'daily labour' are abstract, bureaucratic terms; Orwell would show the dullness in a concrete domestic or workplace detail, such as the desk, the ledger or the clock. Seen in a published essay: "though it shows how dull and managed our daily labour has become" (found 2026-12-22).
 - The personified 'world' is a writerly flourish that asserts the point; Orwell would stay with a plain image, such as the clerk's unused hands or an empty afternoon. Seen in a published essay: "the world outside the door has left him very little to do" (found 2026-12-22).
+- 'Human ingenuity' is an abstract noun generalising the point about the three men; Orwell would stay with the plain fact of the boat, the rope and the barrels rather than close on a moral abstraction. Seen in a published essay: "It leaves you feeling that human ingenuity is a fragile thing when the water gets deep." (found 2027-01-01).
+- 'A hard-working man' and 'brute force' are generic abstractions where Orwell would name the particular man (the harpooner, the policeman) and the plain thing doing the attacking. Seen in a published essay: "the satisfaction of watching a hard-working man fight for his life against a brute force" (found 2027-01-01).
+- 'Utterly' is an intensifier that asserts the point; Orwell would show the incompatibility in the men themselves, e.g. a policeman who hates the sea and a man who smells of beer. Seen in a published essay: "three utterly incompatible men" (found 2027-01-01).
 ## Log
 
 - 25/08/2026 - migrated from config/thinkers.yaml; Avoid list seeded from the first batch.
