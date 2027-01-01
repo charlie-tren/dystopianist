@@ -5846,5 +5846,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2027-01-01"
+  },
+  {
+    "date": "2027-01-01",
+    "thinker": "dickens",
+    "name": "Charles Dickens",
+    "dates": "1812-1870",
+    "object": "influencers",
+    "verdict": "hired friend",
+    "score": 0.8,
+    "essay": "Walking lately behind the fish-market, in an east wind that would have skinned a walrus, I came upon a young woman in no sleeves whatever, holding a bun at the full stretch of her arm and adoring it. She adored it from above; she adored it from the left; she bit it with her lips only, so tenderly that an archbishop's signet could not have been saluted with more regard for its surface, and seven times she cried to it, \"Oh, my goodness, you guys!\" with an astonishment which seven repetitions had done nothing to impair. The bun remained entire. Her arm was blue. Now, I will laugh at a bun with any man living. But I will not laugh at the merchant who lets that girl freeze for a box of face-grease and calls it an opportunity! Nor at the far worse trick played upon the solitary soul at the other end, who is hailed as friend, is confided in as friend, is wept to as friend, and is then, in the very warmth and bosom of that friendship, sold a mattress. A friend! A friend with a discount code; a friend who has ten hundred thousand other friends and could not pick one of them out of a pie; a friend hired, prompted and paid by gentlemen who take uncommonly good care to stand indoors, in their sleeves.",
+    "generated": "2027-01-01T18:01:09+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2027-01-01"
   }
 ]

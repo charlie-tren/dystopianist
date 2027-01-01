@@ -66,6 +66,8 @@ Source: The Uncommercial Traveller (1860-69), Project Gutenberg #914
 - A flat, modern aphoristic tag; a Dickens narrator would press on with a concrete, absurd image or a piled-up indignant clause instead of a summary line. Seen in a published essay: "Yet it means what it says." (found 2026-12-22).
 - When the narrator's blood is up, the voice should build through rhetorical repetition and heat, not close on a bare adverb. Seen in a published essay: "and I felt it, hotly." (found 2026-12-22).
 - A generic verdict on the work; a Dickens narrator would fix on one absurd physical detail of it rather than praise it in the abstract. Seen in a published essay: "The picture is prodigiously clever." (found 2026-12-22).
+- "you guys" is a modern American idiom that jars against the period voice; a Dickens narrator would give the girl an exclamation of his own era, such as a breathless 'Oh, my goodness!' with a more old-fashioned address or an invented outcry. Seen in a published essay: "Oh, my goodness, you guys!" (found 2027-01-01).
+- "discount code" is anachronistic; the indignant hyperbole would need a period commercial image, such as a friend who pushes his wares with a cheap trinket or a salesman's flourish, pinned to something concrete and absurd. Seen in a published essay: "A friend with a discount code" (found 2027-01-01).
 ## Log
 
 - 26/08/2026 - added. Samples pulled verbatim from The Uncommercial Traveller (1860-69), Project Gutenberg #914 via tools/gutenberg_shots.py.
