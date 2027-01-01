@@ -50,6 +50,7 @@ Source: pastiche written for this repo (still in copyright)
 - The error is left unspecified where Ephron would pin it down: she would name the wrong date or detail (a year, a wedding, a divorce) and let the precision carry the joke. Seen in a published essay: "something about my second marriage" (found 2026-12-09).
 - The show is unnamed; Ephron would name the actual programme and perhaps the neighbour's actor, as she names real places and brands. Seen in a published essay: "a television show I did not even like" (found 2026-12-09).
 - Brand is named but the model is not; Ephron would pin the car down (a specific Volvo model and year, such as a 240 wagon) rather than leave it as a body style. Seen in a published essay: "sitting in a Volvo wagon with the engine off" (found 2026-12-10).
+- "Lemon cake" is a generic product category; Ephron would name the bakery or maker (a Zabar's or Payard lemon cake, say), as she does with Waterworks, Kiehl's and Speakman elsewhere in the piece. Seen in a published essay: "On Friday I gave him a check and a slice of lemon cake." (found 2027-01-01).
 ## Log
 
 - 25/08/2026 - added. Both samples are mine: she died in 2012 and is in copyright until 2083, so there is no free source. Expect a looser likeness than the writers with real prose.

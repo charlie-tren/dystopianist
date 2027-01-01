@@ -5832,5 +5832,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2026-12-31"
+  },
+  {
+    "date": "2027-01-01",
+    "thinker": "ephron",
+    "name": "Nora Ephron",
+    "dates": "1941-2012",
+    "object": "the hot shower",
+    "verdict": "a rehearsed grudge",
+    "score": 3.1,
+    "essay": "I have been in the shower for thirty-five minutes, and I would like to say that I was washing my hair. I washed my hair in the first four. The rest of the time I was firing my contractor. I was magnificent. I had dates, I had the invoice for the Waterworks tile he cracked in March, I had a remark about his cousin the electrician that was cruel and also fair, and he just stood there by the Kiehl's, taking it, and then he apologized, and then his wife called to apologize, and I was gracious with her, because none of this is Denise's fault. I have never said one word of this to the man. On Friday I gave him a check and a slice of lemon cake. I do this every morning. I've accepted the Oscar in there. I've left two dinner parties on Central Park West early, in triumph, under a Speakman showerhead that cost more than I told my husband. I tell myself it relaxes me. I come out bright red and looking for a fight. Lately it's my friend Judy. I explain to her why she should have gone to the doctor in the fall, when I told her to. In the shower she listens. She says all right, all right, I'll go. I keep running the hot until there isn't any.",
+    "generated": "2027-01-01T01:54:39+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2027-01-01"
   }
 ]
