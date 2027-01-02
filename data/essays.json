@@ -5874,5 +5874,19 @@
     "provider": "gemini",
     "scored_by": "claude/100",
     "reread": "2027-01-01"
+  },
+  {
+    "date": "2027-01-02",
+    "thinker": "thoreau",
+    "name": "Henry David Thoreau",
+    "dates": "1817-1862",
+    "object": "reclining a seat on a plane",
+    "verdict": "a strange bank",
+    "score": 2.5,
+    "essay": "At twenty past four the man in front of me let down the back of his chair into my dinner, and gained by it three inches. I had thirty between his seat and mine, for which, with the carriage through the air, I had paid $186; he had therefore helped himself to a tenth of my estate, or $18.60, which at fifteen dollars the hour is an hour and fourteen minutes of a man's work. He did not so much as turn his head to thank his creditor. It is expected that I shall recover my loss from the woman behind, and she from the child behind her, and so on to the last bench against the wall, where some poor fellow must take the whole protest of the note, having no one to draw upon. A strange bank, in which thirty rows lie back and not one is richer in room than the first! I kept upright, and was rewarded with a small brown moth on the window, who had paid no fare. He climbed the pane six times while we crossed a single county, fell five, and at the top opened his wings to the sun with such entire satisfaction, in a space hardly an inch wide, that I forgot for some minutes to be injured.",
+    "generated": "2027-01-02T01:59:06+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2027-01-02"
   }
 ]
