@@ -5888,5 +5888,19 @@
     "provider": "claude",
     "scored_by": "claude/100",
     "reread": "2027-01-02"
+  },
+  {
+    "date": "2027-01-02",
+    "thinker": "austen",
+    "name": "Jane Austen",
+    "dates": "1775-1817",
+    "object": "Jaws (1975)",
+    "verdict": "took the trouble",
+    "score": 7.2,
+    "essay": "Mayor Vaughn is so sincerely attached to the prosperity of Amity that he can hardly be brought to regard the loss of a few of its bathers as anything but a difficulty of the season; and I confess that I watched him, in his very cheerful jacket, with more dread than I could spare for the fish. The latter is for a long while most becomingly reserved. We are given the water, the legs suspended in it, and two low notes which advance upon one another with increasing eagerness, by which means every spectator is prevailed upon to furnish a monster of his own, considerably superior, I suspect, to any that the workshop could supply. When at length the animal presents himself, he has something of the air of a guest who has been too warmly described beforehand. By that time, however, we are at sea with three men who might not have endured one another for an evening on shore, and in their comparing of scars, succeeded by Quint's dreadful recollection of the men lost about him in the water, I found an interest which no quantity of teeth could have produced. The film wishes us to be frightened, and obtains its wish; but it has taken the trouble first to make us care who is eaten.",
+    "generated": "2027-01-02T18:01:23+00:00",
+    "provider": "claude",
+    "scored_by": "claude/100",
+    "reread": "2027-01-02"
   }
 ]
